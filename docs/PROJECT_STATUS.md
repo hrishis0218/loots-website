@@ -1,0 +1,28 @@
+# Project status — 20 November 2026
+
+## Implementation
+
+All nine requested main pages are implemented, plus a custom 404 and accessibility/privacy page. Shared responsive navigation, footer, metadata, canonical URLs, favicon, social preview, sitemap and robots file are included. Projects, members, publications, news and gallery use validated content collections.
+
+Six project records include the requested seven names because METACUC and Metal Composites for Ultrathin Infrared Coatings refer to the same grant. The site has eight current members, five former members, six verified selected publications and one sourced Institute news item. Search/year filters work without a backend. Approved photos/videos remain a content dependency; the gallery currently presents an original conceptual optics illustration.
+
+## Validation
+
+- Astro 7.4.13; check: zero errors, warnings or hints.
+- Production build: 11 HTML pages and XML sitemap.
+- Static test: all local links, anchors, images, metadata, heading presence and duplicate record/DOI checks pass (267 local references before addition of external member profiles).
+- npm audit: zero vulnerabilities after upgrading the original Astro 6 dependency.
+- Browser: all 11 pages checked at 1440 px desktop, 768 px tablet and 390 px mobile; no horizontal overflow. Loaded images are valid; no browser console errors/warnings observed.
+- Publication search tested with an author, a combined year filter and no-result query (2, 1 and 0 matches). Mobile menu opens and Escape closes it. Skip link and focus styling are present; basic keyboard testing completed. This is not a certified WCAG audit.
+- Institutional and project source URLs returned HTTP 200. Two publisher endpoints reject automated HEAD requests with HTTP 403; their references were independently verified through the web reader and bibliographic sources. No known broken local navigation.
+- Empty gallery content produces an intentional Astro content-loader warning; no public placeholders are emitted.
+
+## Deployment
+
+Dedicated public repository created: https://github.com/hrishis0218/loots-website
+
+GitHub Pages workflow is prepared. Deployment verification is in progress; do not interpret the expected URL as a confirmed live site until this section is updated.
+
+## Maintenance
+
+Use the GitHub JSON editing workflow in CONTENT_GUIDE. Source provenance is in SOURCES; missing media, role confirmations and inventory are in MISSING_INFORMATION. No CMS is installed because authentication and editing have not been verified. Original files and staged starter are preserved locally and excluded from publication.

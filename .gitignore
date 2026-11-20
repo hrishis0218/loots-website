@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.env*
+!.env.example
+.local-backup/
+test-results/
+playwright-report/
+lab-website/
+lab-research-agent/
+loots-agent-kit/
+*.zip
+__pycache__/
+*.log

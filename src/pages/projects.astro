@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import Funding from '../components/Funding.astro';
+import { getCollection } from 'astro:content';
+import { date, status } from '../lib';
+const projects = (await getCollection('projects')).sort((a, b) =>
+  (b.data.end || '').localeCompare(a.data.end || ''),
+);
+---
+
+<Layout title="Projects">
+  <PageIntro
+    title="Research projects."
+    description="Current investigations and completed collaborations in optical materials, nanostructures and thin-film coatings."
+  />
+  <div class="wrap section">
+    {['Active', 'Completed', 'Upcoming'].map(
+      (group) =>
+        projects.some((p) => status(p.data) === group) && (
+          <section class="team-section">
+            <h2>{group} projects</h2>
+            {projects
+              .filter((p) => status(p.data) === group)
+              .map(({ id, data: p }) => (
+                <article class="project" id={id}>
+                  <div>
+                    <span
+                      class:list={[
+                        'badge',
+                        group === 'Completed' && 'completed',
+                      ]}
+                    >
+                      {group}
+                    </span>
+                    <p class="meta">
+                      {p.start ? date(p.start) : 'Ended'}
+                      <br />
+                      {p.start ? '– ' : ''}
+                      {p.end && date(p.end)}
+                    </p>
+                    {p.acronym && <p class="eyebrow">{p.acronym}</p>}
+                  </div>
+                  <div>
+                    <h3>{p.title}</h3>
+                    <p class="summary">{p.summary}</p>
+                    <dl>
+                      <dt>Principal investigator</dt>
+                      <dd>{p.pi}</dd>
+                      <dt>Funding / programme</dt>
+                      <dd>{p.funding}</dd>
+                      {p.code && (
+                        <>
+                          <dt>Project identifier</dt>
+                          <dd>{p.code}</dd>
+                        </>
+                      )}
+                    </dl>
+                    <div class="source-links">
+                      {p.sources.map((source, i) => (
+                        <a href={source}>
+                          {source.includes('croris')
+                            ? 'CroRIS record'
+                            : i === 0
+                              ? 'Institutional record'
+                              : 'Additional source'}
+                        </a>
+                      ))}
+                      {p.website && <a href={p.website}>Project website</a>}
+                    </div>
+                  </div>
+                </article>
+              ))}
+          </section>
+        ),
+    )}
+    <Funding />
+  </div>
+</Layout>

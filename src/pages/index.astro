@@ -1,0 +1,160 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Optics from '../components/Optics.astro';
+import Publication from '../components/Publication.astro';
+import Funding from '../components/Funding.astro';
+import research from '../content/research.json';
+import { getCollection } from 'astro:content';
+import { path, date } from '../lib';
+const publications = (await getCollection('publications'))
+  .filter((p) => p.data.featured)
+  .sort((a, b) => b.data.year - a.data.year);
+const news = (await getCollection('news')).sort((a, b) =>
+  b.data.date.localeCompare(a.data.date),
+);
+const project = (await getCollection('projects')).find(
+  (p) => p.id === 'potentials',
+)!;
+---
+
+<Layout title="Home">
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Laboratory for Optics and Optical Thin Films</p>
+      <h1>
+        Understanding light.
+        <br />
+        <em>
+          Engineering its
+          <br class="desktop-break" /> interaction with matter.
+        </em>
+      </h1>
+      <p class="lead">
+        We explore optical materials, thin films and nanoscale structures at the
+        Ruđer Bošković Institute in Zagreb.
+      </p>
+      <div class="actions">
+        <a class="button" href={path('research/')}>
+          Explore our research
+        </a>
+        <a class="text-link" href={path('about/')}>
+          Meet the laboratory
+        </a>
+      </div>
+    </div>
+    <Optics />
+  </section>
+  <div class="research-strip">
+    <div class="wrap">
+      <span>Materials</span>
+      <span>Coatings & structures</span>
+      <span>Numerical modelling</span>
+      <span class="strip-location">Zagreb · Croatia</span>
+    </div>
+  </div>
+  <section class="wrap section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Our research</p>
+        <h2>
+          From the material
+          <br />
+          to the optical response.
+        </h2>
+      </div>
+      <p>
+        Three connected research areas bring together fabrication, optical
+        characterisation and modelling.
+      </p>
+    </div>
+    <div class="research-grid">
+      {research.map((area) => (
+        <article class="research-card">
+          <div class={`mini-motif ${area.id}`} aria-hidden="true">
+            <i />
+            <i />
+            <i />
+            <i />
+          </div>
+          <h3>
+            <a href={path(`research/#${area.id}`)}>{area.title}</a>
+          </h3>
+          <p>{area.short}</p>
+          <a class="text-link" href={path(`research/#${area.id}`)}>
+            Discover this area
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section class="project-feature">
+    <div class="wrap feature-grid">
+      <div>
+        <p class="eyebrow">Featured project · 2023–2027</p>
+        <h2>{project.data.acronym}</h2>
+        <p class="feature-title">{project.data.title}</p>
+        <p>{project.data.summary}</p>
+        <a class="button light" href={path('projects/#potentials')}>
+          Explore the project
+        </a>
+      </div>
+      <div class="project-note">
+        <span class="large-symbol" aria-hidden="true">
+          hν
+        </span>
+        <p>
+          Light–matter interaction
+          <br />
+          at the nanoscale
+        </p>
+        <div class="rule" />
+        <p class="meta">
+          Principal investigator
+          <br />
+          <strong>{project.data.pi}</strong>
+        </p>
+        <p class="meta">{project.data.code}</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Selected publications</p>
+        <h2>Research in print.</h2>
+      </div>
+      <a class="text-link" href={path('publications/')}>
+        Browse publications
+      </a>
+    </div>
+    {publications.map((publication) => (
+      <Publication publication={publication} />
+    ))}
+  </section>
+  {news.length > 0 && (
+    <section class="pale">
+      <div class="wrap section news-grid">
+        <div>
+          <p class="eyebrow">From the Institute</p>
+          <h2>Research news.</h2>
+          <p>Selected reporting on the laboratory’s work.</p>
+        </div>
+        <div>
+          {news.map((n) => (
+            <article class="news-item">
+              <time datetime={n.data.date}>{date(n.data.date)}</time>
+              <h3>
+                <a href={n.data.source}>{n.data.title}</a>
+              </h3>
+              <p>{n.data.summary}</p>
+              <a href={n.data.source}>Read the Institute’s report</a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+  <div class="wrap section">
+    <Funding />
+  </div>
+</Layout>

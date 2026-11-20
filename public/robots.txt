@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hrishis0218.github.io/loots-website/sitemap.xml

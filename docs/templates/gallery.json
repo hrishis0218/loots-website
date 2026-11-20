@@ -1,0 +1,9 @@
+{
+  "id": "replace-with-unique-id",
+  "src": "images/approved-photo.jpg",
+  "alt": "Describe the real subject and activity",
+  "caption": "Verified caption and photographer credit",
+  "category": "Laboratory",
+  "kind": "image",
+  "source": "Record image ownership and publication permission here"
+}

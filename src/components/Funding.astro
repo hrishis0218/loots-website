@@ -1,0 +1,25 @@
+---
+import { path } from '../lib';
+import { getEntry } from 'astro:content';
+const project = (await getEntry('projects', 'potentials'))!.data;
+---
+
+<aside class="funding">
+  <a href="https://hrzz.hr/en/" class="funder-logo">
+    <img
+      src={path('images/hrzz.png')}
+      width="200"
+      height="100"
+      alt="Croatian Science Foundation"
+      loading="lazy"
+    />
+  </a>
+  <div>
+    <p class="eyebrow">Research support</p>
+    <p>
+      {project.acronym} is funded by the {project.funding} under project{' '}
+      {project.code}. Funding for completed projects is acknowledged in the{' '}
+      <a href={path('projects/')}>project archive</a>.
+    </p>
+  </div>
+</aside>

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "potentials",
+    "acronym": "POTENTIALS",
+    "title": "Plasmon-Assisted Secondary Nucleation and Growth of Nanoparticles",
+    "pi": "Stefano Antonio Mezzasalma",
+    "start": "2023-12-31",
+    "end": "2027-12-30",
+    "funding": "Croatian Science Foundation (HRZZ)",
+    "code": "HRZZ-IP-2022-10-3456",
+    "summary": "Investigating how light promotes secondary nucleation and nanoparticle growth, combining experiments with statistical physics and nano-optical modelling. Collaborating laboratories include CFM in Spain and INRS in Canada.",
+    "sources": [
+      "https://www.croris.hr/projekti/projekt/11787",
+      "https://www.irb.hr/Istrazivanja/Projekti/Sekundarna-nukleacija-i-rast-nanocestica-uz-pomoc-plazmona"
+    ]
+  },
+  {
+    "id": "metacuc",
+    "acronym": "METACUC",
+    "title": "Metal Composites for Ultrathin Infrared Coatings",
+    "pi": "Jordi Sancho Parramon",
+    "start": "2020-02-01",
+    "end": "2024-01-31",
+    "funding": "Croatian Science Foundation (HRZZ)",
+    "code": "IP-2019-04-5424",
+    "summary": "Studying metal composites for ultrathin coatings, with an emphasis on infrared optical response and interference in thin, absorbing layers.",
+    "sources": [
+      "https://www.irb.hr/eng/Research/Projects/Metal-composites-for-ultrathin-infrared-coatings",
+      "https://www.croris.hr/projekti/projekt/4531"
+    ],
+    "website": "https://sites.google.com/view/metacuc"
+  },
+  {
+    "id": "pamsec",
+    "acronym": "PAMSEC",
+    "title": "Plasmonic Alternative Materials for Solar Energy Conversion",
+    "pi": "Jordi Sancho Parramon",
+    "start": "2017-06-01",
+    "end": "2019-05-31",
+    "funding": "Croatian Science Foundation (HRZZ)",
+    "code": null,
+    "summary": "Exploring alternative plasmonic materials and nanostructured films for solar-energy conversion.",
+    "sources": [
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Projects/Plasmonic-alternative-materials-for-solar-energy-conversion"
+    ]
+  },
+  {
+    "id": "metasurfaces",
+    "title": "Optical Metasurfaces Fabricated by Focused Ion Beam",
+    "pi": "Jordi Sancho Parramon",
+    "start": null,
+    "end": "2017-01-31",
+    "funding": "Bilateral scientific collaboration",
+    "code": null,
+    "summary": "A collaboration with the University of Maribor combining thin-film fabrication, electromagnetic design and focused-ion-beam patterning to investigate epsilon-near-zero metasurfaces.",
+    "sources": [
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Projects/Optical-metasurfaces-fabricated-by-focused-ion-beam"
+    ]
+  },
+  {
+    "id": "reptosnanodops",
+    "acronym": "REPTOSNANODOPS",
+    "title": "Electric Field Assisted Dissolution in Thin Optical Films — Nanostructuring, Doping, Porous Layers",
+    "pi": "Vesna Janicki",
+    "start": "2017-09-01",
+    "end": "2021-08-31",
+    "funding": "Croatian Science Foundation (HRZZ)",
+    "code": "IP-2016-06-2168",
+    "summary": "Investigating electric-field-assisted dissolution as a method for doping, creating porous layers and restructuring thin-film systems.",
+    "sources": ["https://www.croris.hr/projekti/projekt/3432"]
+  },
+  {
+    "id": "bicro",
+    "title": "Towards Technology for Low-Cost Production of Nanostructures by Electric Field Assisted Dissolution of Conductive Thin Films",
+    "pi": "Vesna Janicki",
+    "start": null,
+    "end": "2017-05-31",
+    "funding": "Business Innovation Croatian Agency (BICRO)",
+    "code": null,
+    "summary": "Research towards a low-cost method for producing nanostructures through electric-field-assisted dissolution of conductive films.",
+    "sources": [
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+    ]
+  }
+]

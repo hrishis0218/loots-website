@@ -1,0 +1,15 @@
+{
+  "id": "potentials",
+  "acronym": "POTENTIALS",
+  "title": "Plasmon-Assisted Secondary Nucleation and Growth of Nanoparticles",
+  "pi": "Stefano Antonio Mezzasalma",
+  "start": "2023-12-31",
+  "end": "2027-12-30",
+  "funding": "Croatian Science Foundation (HRZZ)",
+  "code": "HRZZ-IP-2022-10-3456",
+  "summary": "Investigating how light promotes secondary nucleation and nanoparticle growth, combining experiments with statistical physics and nano-optical modelling. Collaborating laboratories include CFM in Spain and INRS in Canada.",
+  "sources": [
+    "https://www.croris.hr/projekti/projekt/11787",
+    "https://www.irb.hr/Istrazivanja/Projekti/Sekundarna-nukleacija-i-rast-nanocestica-uz-pomoc-plazmona"
+  ]
+}

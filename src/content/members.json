@@ -1,0 +1,145 @@
+[
+  {
+    "id": "member-0",
+    "name": "Jordi Sancho Parramon",
+    "group": "Researchers",
+    "role": "Scientific advisor",
+    "email": "Jordi.Sancho.Parramon@irb.hr",
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-1",
+    "name": "Vesna Janicki",
+    "group": "Researchers",
+    "role": "Senior Scientist",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Vesna-Janicki",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-2",
+    "name": "Vesna Blažek Bregović",
+    "group": "Researchers",
+    "role": "Professional Advisor",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Vesna-Blazek-Bregovic",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-3",
+    "name": "Stefano Mezzasalma",
+    "group": "Researchers",
+    "role": "Senior Research Associate",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Stefano-Mezzasalma",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-4",
+    "name": "Ismail Abdelhamid Mohamed Ibrahim",
+    "group": "Research associates",
+    "role": "Senior Assistant",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Ismail-Abdelhamid-Mohamed-Ibrahim",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-5",
+    "name": "Hrishikesh Kamble",
+    "group": "Doctoral researchers",
+    "role": "Assistant",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Hrishikesh-Kamble",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-6",
+    "name": "Ivan Petranović",
+    "group": "Doctoral researchers",
+    "role": "Assistant",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Ivan-Petranovic",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "member-7",
+    "name": "Isuf Tredhaku",
+    "group": "Doctoral researchers",
+    "role": "Assistant",
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Isuf-Tredhaku",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films"
+  },
+  {
+    "id": "former-0",
+    "name": "Petar Pervan",
+    "group": "Former members",
+    "role": null,
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": null,
+    "source": "User-provided LOOTS agent kit, 2026-11-20"
+  },
+  {
+    "id": "former-1",
+    "name": "Elizabeth Hedl",
+    "group": "Former members",
+    "role": null,
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": null,
+    "source": "User-provided LOOTS agent kit, 2026-11-20"
+  },
+  {
+    "id": "former-2",
+    "name": "Matej Bubaš",
+    "group": "Former members",
+    "role": null,
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": null,
+    "source": "User-provided LOOTS agent kit, 2026-11-20"
+  },
+  {
+    "id": "former-3",
+    "name": "Boris Okorn",
+    "group": "Former members",
+    "role": null,
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": null,
+    "source": "User-provided LOOTS agent kit, 2026-11-20"
+  },
+  {
+    "id": "former-4",
+    "name": "Nirmala D’Souza",
+    "group": "Former members",
+    "role": null,
+    "email": null,
+    "photo": null,
+    "interests": null,
+    "profile": null,
+    "source": "User-provided LOOTS agent kit, 2026-11-20"
+  }
+]

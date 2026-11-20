@@ -1,0 +1,82 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import Funding from '../components/Funding.astro';
+import site from '../content/site.json';
+import { path } from '../lib';
+---
+
+<Layout title="About">
+  <PageIntro
+    title="A laboratory for light & matter."
+    eyebrow="About LOOTS"
+    description="Optical materials and electromagnetic structures, studied through fabrication, characterisation and numerical modelling."
+  />
+  <section class="wrap section split">
+    <div class="prose">
+      <h2>Our laboratory</h2>
+      <p>
+        The Laboratory for Optics and Optical Thin Films is part of the Division
+        of Materials Physics at the Ruđer Bošković Institute in Zagreb, Croatia.
+      </p>
+      <p>
+        Our scientific focus spans optical thin-film materials, coatings and
+        electromagnetic structures, and numerical modelling in nano-optics. We
+        connect the structure of materials with their optical response, from
+        individual nanoparticles to multilayer systems.
+      </p>
+      <h2>Our research approach</h2>
+      <p>
+        Design, fabrication and optical characterisation inform one another.
+        Experiments establish how materials respond to light; theoretical and
+        numerical work helps explain that response and guide the design of new
+        structures.
+      </p>
+      <p>
+        The Institute lists laboratory services in coating design, thin-film
+        deposition and optical characterisation, including measurements of
+        reflection, transmission and absorption.
+      </p>
+      <a href={site.labUrl}>Read the institutional laboratory profile</a>
+    </div>
+    <aside class="side-panel">
+      <p class="eyebrow">At the Institute</p>
+      <h2>{site.institution}</h2>
+      <p>{site.division}</p>
+      <p>{site.address}</p>
+      <a class="text-link" href={path('team/')}>
+        Meet the team
+      </a>
+    </aside>
+  </section>
+  <section class="pale">
+    <div class="wrap section split">
+      <div>
+        <p class="eyebrow">Working together</p>
+        <h2>
+          Research across disciplines
+          <br />
+          and borders.
+        </h2>
+      </div>
+      <div class="prose">
+        <p>
+          POTENTIALS brings together theoretical work at RBI with experiments at
+          CFM in Spain and INRS in Canada. Earlier metasurface research combined
+          the laboratory’s thin-film expertise with focused-ion-beam
+          nanostructuring at the University of Maribor.
+        </p>
+        <p>
+          These collaborations connect materials preparation, optical
+          measurements and modelling around shared scientific questions.
+        </p>
+        <a href={path('projects/')}>
+          Explore collaborations through our projects
+        </a>
+      </div>
+    </div>
+  </section>
+  <div class="wrap section">
+    <Funding />
+  </div>
+</Layout>

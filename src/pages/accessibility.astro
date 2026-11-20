@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import site from '../content/site.json';
+---
+
+<Layout title="Accessibility & privacy">
+  <PageIntro
+    title="Accessible by design."
+    eyebrow="Accessibility & privacy"
+    description="A lightweight website, with readable content and straightforward navigation."
+  />
+  <div class="wrap section prose">
+    <h2>Accessibility</h2>
+    <p>
+      This site supports keyboard navigation, visible focus indicators, a
+      skip-to-content link and responsive text. Publication search and gallery
+      filters progressively enhance content that remains available without
+      JavaScript.
+    </p>
+    <p>
+      If you encounter an access problem, please email{' '}
+      <a class="email" href={`mailto:${site.email}`}>
+        {site.email}
+      </a>{' '}
+      with the page address and a description of the issue.
+    </p>
+    <h2>Privacy</h2>
+    <p>
+      This website does not use analytics, tracking cookies or contact forms.
+      Email links open your email application. External services, including
+      GitHub Pages, the Institute’s website, maps and journal publishers,
+      operate under their own privacy policies. The hosting provider may process
+      standard request logs.
+    </p>
+    <h2>Scientific records</h2>
+    <p>
+      Project records and selected publications link to their institutional or
+      publisher sources. Publication listings are curated and are not a complete
+      bibliography.
+    </p>
+  </div>
+</Layout>

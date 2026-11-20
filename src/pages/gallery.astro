@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import Optics from '../components/Optics.astro';
+import { getCollection } from 'astro:content';
+import { path } from '../lib';
+const items = await getCollection('gallery');
+const categories = [...new Set(items.map((i) => i.data.category))];
+---
+
+<Layout title="Gallery">
+  <PageIntro
+    title="A closer look."
+    eyebrow="Gallery"
+    description="The laboratory’s research, people and shared scientific life."
+  />
+  <div class="wrap section">
+    {items.length ? (
+      <>
+        <div class="filter-bar" id="gallery-controls" hidden>
+          <label>
+            Category
+            <select id="gallery-category">
+              <option value="all">All categories</option>
+              {categories.map((c) => (
+                <option>{c}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <div class="gallery-grid">
+          {items.map(({ data: item }) => (
+            <figure data-category={item.category}>
+              {item.kind === 'video' ? (
+                <video
+                  controls
+                  preload="metadata"
+                  poster={item.poster ? path(item.poster) : undefined}
+                  aria-label={item.alt}
+                >
+                  <source src={path(item.src)} />
+                </video>
+              ) : (
+                <a href={path(item.src)}>
+                  <img
+                    src={path(item.src)}
+                    alt={item.alt}
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </a>
+              )}
+              <figcaption>{item.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </>
+    ) : (
+      <div class="empty-gallery">
+        <Optics />
+        <div>
+          <p class="eyebrow">Optics, illustrated</p>
+          <h2>
+            At every interface,
+            <br />
+            light takes a new path.
+          </h2>
+          <p>
+            Our multilayer schematic illustrates the interplay of reflection and
+            transmission in an optical coating.
+          </p>
+          <p>
+            Explore the science behind thin-film materials and structured
+            surfaces.
+          </p>
+          <a class="text-link" href={path('research/')}>
+            Explore our research
+          </a>
+        </div>
+      </div>
+    )}
+  </div>
+</Layout>
+<script>
+  const select = document.querySelector<HTMLSelectElement>('#gallery-category');
+  const controls = document.querySelector<HTMLElement>('#gallery-controls');
+  if (select && controls) {
+    controls.hidden = false;
+    select.addEventListener('change', () =>
+      document
+        .querySelectorAll<HTMLElement>('[data-category]')
+        .forEach(
+          (item) =>
+            (item.hidden =
+              select.value !== 'all' && item.dataset.category !== select.value),
+        ),
+    );
+  }
+</script>
