@@ -17,4 +17,3 @@ Run `npm ci`, `npm run check`, `npm run build`, `npm test`. Node 24 LTS is used 
 METACUC is the acronym of the 2020–2024 metal-composites grant IP-2019-04-5424; do not duplicate it. Follow the user-supplied former-member roster over stale public listings. Do not assign Jordi a laboratory-head title. Use only verified bibliographic metadata.
 
 Original inputs and the staged-starter backup are preserved locally and ignored; never `git add` the legacy `lab-website`, `lab-research-agent`, ZIPs or `.local-backup`. No original photos were present. The empty media collection is intentional; use the scientific illustration until approved photos/videos arrive. Never rerun `.local-backup/seed-content.mjs` over maintained content.
-

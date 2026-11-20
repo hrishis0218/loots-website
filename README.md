@@ -24,7 +24,7 @@ Open a JSON file in `src/content/`, select the pencil button, make the edit and 
 ## Deployment
 
 Target repository: `https://github.com/hrishis0218/loots-website`.
-Expected Pages URL: `https://hrishis0218.github.io/loots-website/` (see PROJECT_STATUS for actual deployment state).
+Live website: https://hrishis0218.github.io/loots-website/ — deployed and verified on 20 November 2026. See PROJECT_STATUS for validation evidence.
 
 Set repository Settings → Pages → Source to **GitHub Actions**. `.github/workflows/deploy.yml` checks, builds, tests and deploys `dist/` on pushes to main. Pull requests run validation without deploying. A monthly build refreshes date-dependent project status.
 

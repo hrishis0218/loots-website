@@ -13,4 +13,3 @@ Public assets are in `public/`. The original SVG schematic and social-preview ar
 GitHub Actions uses Node 24, `npm ci`, Astro check, build and static output validation, then the official Pages artifact/deploy actions. `site` and `base` in `astro.config.mjs` target hrishis0218/loots-website. Changing the repository name also requires changing the sitemap, robots URL and static test base.
 
 The original repository had no commits, no remote and a staged starter deleted from disk. Its staged patch was preserved in `.local-backup/original-staged.patch`. Legacy inputs remain local and ignored. `.local-backup/seed-content.mjs` documents the initial migration only; do not rerun it over edited content.
-
