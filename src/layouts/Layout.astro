@@ -8,7 +8,7 @@ interface Props {
 }
 const {
   title,
-  description = 'Exploring optical thin films, coatings and light–matter interaction at the Ruđer Bošković Institute in Zagreb, Croatia.',
+  description = 'Optical thin-film materials, plasmonics and nano-optical modelling at the Ruđer Bošković Institute in Zagreb, Croatia.',
 } = Astro.props;
 const links = [
   'About',
@@ -127,7 +127,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </div>
       <div class="wrap footer-bottom">
         <span>© {new Date().getFullYear()} LOOTS</span>
-        <span>Optical materials. Thoughtfully engineered.</span>
+        <span>Optical thin films · Plasmonics · Nano-optics</span>
         <a href={path('accessibility/')}>Accessibility & privacy</a>
       </div>
     </footer>

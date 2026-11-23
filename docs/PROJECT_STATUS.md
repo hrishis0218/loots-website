@@ -1,33 +1,32 @@
-# Project status — 20 November 2026
+# Project status — 23 November 2026
 
-## Implementation
+## Scientific revision
 
-All nine requested main pages are implemented, plus a custom 404 and accessibility/privacy page. Shared responsive navigation, footer, metadata, canonical URLs, favicon, social preview, sitemap and robots file are included. Projects, members, publications, news and gallery use validated content collections.
+The existing Astro application and GitHub repository are retained. All nine main pages, 404 and accessibility/privacy remain available. Home now introduces thin-film materials and plasmonics, with three dated news items, three research areas, recent papers and people/facilities/project links. Funding details remain on Projects. The cobalt/navy palette and contiguous coating cross-section replace the earlier muted design and exploded-sheet schematic.
 
-Six project records include the requested seven names because METACUC and Metal Composites for Ultrathin Infrared Coatings refer to the same grant. The site has eight current members, five former members, six verified selected publications and one sourced Institute news item. Search/year filters work without a backend. Approved photos/videos remain a content dependency; the gallery currently presents an original conceptual optics illustration.
+The directory contains nine current members and four former members. Matej Bubaš is current and permanent. Nine IRB profiles and emails, seven ORCIDs, one directly linked Scholar profile, two attributable ResearchGate profiles and four public telephone/extensions are recorded. Positions determine directory groups; evidence accompanies specialisation summaries.
+
+The bibliography has 45 unique DOI records (39 additions), newest year 2026, with full author lists and provenance. Search/year filtering is retained. Seven equipment/capability entries distinguish LOOTS V-VASE, shared IRB SEM, publication-documented experimental systems with unconfirmed custody, a collaborator facility and software use. No inventory ownership is inferred from coauthorship. Six project records are preserved; METACUC and the metal-composites grant remain one record.
+
+No approved photographs were supplied. Gallery therefore presents the scientific schematic; the empty collection warning is expected. Missing external profiles, offices, equipment details and one deferred 2026 publication are documented in MISSING_INFORMATION.
 
 ## Validation
 
-- Astro 7.4.13; check: zero errors, warnings or hints.
-- Production build: 11 HTML pages and XML sitemap.
-- Static test: all local links, anchors, images, metadata, heading presence and duplicate record/DOI checks pass (267 local references before addition of external member profiles).
-- npm audit: zero vulnerabilities after upgrading the original Astro 6 dependency.
-- Browser: all 11 pages checked at 1440 px desktop, 768 px tablet and 390 px mobile; no horizontal overflow. Loaded images are valid; no browser console errors/warnings observed.
-- Publication search tested with an author, a combined year filter and no-result query (2, 1 and 0 matches). Mobile menu opens and Escape closes it. Skip link and focus styling are present; basic keyboard testing completed. This is not a certified WCAG audit.
-- Eight principal text/background colour combinations passed a 4.5:1 contrast check; measured ratios range from 5.59:1 to 13.90:1.
-- Institutional and project source URLs returned HTTP 200. Two publisher endpoints reject automated HEAD requests with HTTP 403; their references were independently verified through the web reader and bibliographic sources. No known broken local navigation.
-- Empty gallery content produces an intentional Astro content-loader warning; no public placeholders are emitted.
+- Astro check: 20 files, zero errors, warnings or hints.
+- Production build: 11 HTML pages plus XML sitemap.
+- Static validation: 267 local link/asset references pass; metadata, headings, anchors, image alt text, duplicate IDs/DOIs and invalid replacement-character checks pass.
+- Browser visual review: all 11 pages at 1440×1000 desktop and 390×844 mobile, without horizontal overflow. Corrected content-loader ordering and a text-encoding issue during review.
+- Publication author search plus 2026 filter returns one Tredhaku paper; unmatched search gives the empty state. Mobile navigation opens and closes with Escape. News pause control stops animation and reveals the full static list. Hover/focus and reduced-motion rules are included; reduced-motion behavior was checked in source, not by OS preference emulation.
+- Gallery/assets and current source details are documented; basic browser checks are not a certified accessibility audit.
 
 ## Deployment
 
-Dedicated public repository created: https://github.com/hrishis0218/loots-website
+Authorised repository: https://github.com/hrishis0218/loots-website
 
-Live website: https://hrishis0218.github.io/loots-website/
+Production URL: https://hrishis0218.github.io/loots-website/
 
-GitHub Pages is enabled with `build_type: workflow`. The first production deployment succeeded from commit `839b2f9`. Both the build and deployment jobs succeeded: https://github.com/hrishis0218/loots-website/actions/runs/44747247075. The live homepage was opened and visually verified in the browser. There are no deployment or authentication blockers.
-
-The final documentation-only commit records this result with `[skip ci]`; it does not change rendered website content. Subsequent content/application commits trigger normal validation and deployment.
+The revision is ready for the existing GitHub Pages workflow. Deployment result will be recorded after the build and live-browser verification.
 
 ## Maintenance
 
-Use the GitHub JSON editing workflow in CONTENT_GUIDE. Source provenance is in SOURCES; missing media, role confirmations and inventory are in MISSING_INFORMATION. No CMS is installed because authentication and editing have not been verified. Original files and staged starter are preserved locally and excluded from publication.
+Use the GitHub JSON workflow in CONTENT_GUIDE. Equipment is now a validated content collection alongside projects, members, publications, news and gallery. AGENTS.md and both SKILL.md files retain the corrected scientific scope and roster. Original inputs/research downloads remain ignored in .local-backup. No CMS or unsupported authentication workflow is presented as operational.

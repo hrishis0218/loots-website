@@ -13,7 +13,7 @@ const years = [...new Set(publications.map((p) => p.data.year))];
   <PageIntro
     title="Published research."
     eyebrow="Publications"
-    description="A curated selection of laboratory publications, with complete author lists and links to the original papers."
+    description="A verified bibliography of laboratory research and collaborations, organised by journal year. Full author lists and DOI links accompany each record."
   />
   <div class="wrap section">
     <div class="filter-bar" hidden id="publication-controls">
@@ -36,6 +36,10 @@ const years = [...new Set(publications.map((p) => p.data.year))];
       </label>
       <p class="filter-status" role="status" id="publication-status"></p>
     </div>
+    <p class="meta">
+      {publications.length} verified records · 2018–2026 · Updated 23 November
+      2026. Coverage is selective for earlier years.
+    </p>
     <p class="meta">
       For further records, visit{' '}
       <a href="https://fulir.irb.hr/">FULIR, the Institute’s open repository</a>{' '}

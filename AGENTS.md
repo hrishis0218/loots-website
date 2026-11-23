@@ -14,6 +14,8 @@ Root Astro 7 static application, with validated JSON content collections in `src
 
 Run `npm ci`, `npm run check`, `npm run build`, `npm test`. Node 24 LTS is used in CI. Every internal URL must use `path()` from `src/lib.ts` because the Pages base is `/loots-website/`. Do not add dependencies without a concrete need. No database, tracking, external fonts or contact-form service.
 
-METACUC is the acronym of the 2020–2024 metal-composites grant IP-2019-04-5424; do not duplicate it. Follow the user-supplied former-member roster over stale public listings. Do not assign Jordi a laboratory-head title. Use only verified bibliographic metadata.
+METACUC is the acronym of the 2020–2024 metal-composites grant IP-2019-04-5424; do not duplicate it. Matej Bubaš is a current permanent member per the latest correction, superseding the original kit. The four former members are Petar Pervan, Elizabeth Hedl, Boris Okorn and Nirmala D'Souza. Do not assign Jordi a laboratory-head title. Use only verified bibliographic metadata.
 
 Original inputs and the staged-starter backup are preserved locally and ignored; never `git add` the legacy `lab-website`, `lab-research-agent`, ZIPs or `.local-backup`. No original photos were present. The empty media collection is intentional; use the scientific illustration until approved photos/videos arrive. Never rerun `.local-backup/seed-content.mjs` over maintained content.
+
+Scientific descriptions must name thin-film materials, metal–dielectric composites, plasmonics and nano-optical modelling. Preserve the contiguous coating schematic and accessible news controls. Equipment ownership requires institutional evidence; experimental use alone is insufficient. Publication records include metadataSources and connection. Read the revised SOURCES and MISSING_INFORMATION before adding identities or inventory.

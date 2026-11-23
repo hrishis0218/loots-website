@@ -22,9 +22,10 @@ const members = defineCollection({
   schema: z.object({
     name: z.string(),
     group: z.enum([
-      'Researchers',
-      'Research associates',
-      'Doctoral researchers',
+      'Scientific staff',
+      'Professional staff',
+      'Senior assistants',
+      'Assistants',
       'Former members',
     ]),
     role: z.string().nullable(),
@@ -33,6 +34,9 @@ const members = defineCollection({
     interests: z.string().nullable(),
     profile: source.nullable(),
     source: z.string(),
+    phone: z.string().optional(),
+    links: z.array(z.object({ label: z.string(), url: source })).default([]),
+    evidence: z.array(source).default([]),
   }),
 });
 const publications = defineCollection({
@@ -47,6 +51,8 @@ const publications = defineCollection({
     doi: z.string().regex(/^10\./),
     source: source,
     featured: z.boolean().default(false),
+    connection: z.string().optional(),
+    metadataSources: z.array(source).default([]),
   }),
 });
 const news = defineCollection({
@@ -70,4 +76,25 @@ const gallery = defineCollection({
     source: z.string(),
   }),
 });
-export const collections = { projects, members, publications, news, gallery };
+const equipment = defineCollection({
+  loader: file('src/content/equipment.json'),
+  schema: z.object({
+    group: z.string(),
+    name: z.string(),
+    manufacturer: z.string().nullable(),
+    model: z.string(),
+    location: z.string(),
+    range: z.string().nullable(),
+    description: z.string(),
+    note: z.string(),
+    sources: z.array(z.object({ label: z.string(), url: source })).min(1),
+  }),
+});
+export const collections = {
+  projects,
+  members,
+  publications,
+  news,
+  gallery,
+  equipment,
+};

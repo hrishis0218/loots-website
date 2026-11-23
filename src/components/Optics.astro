@@ -1,67 +1,86 @@
 <figure class="optics">
   <svg
-    viewBox="0 0 600 460"
+    viewBox="0 0 600 470"
     role="img"
     aria-labelledby="optics-title optics-desc"
   >
-    <title id="optics-title">Light interacting with a multilayer coating</title>
+    <title id="optics-title">Contiguous dielectric coating on a substrate</title>
     <desc id="optics-desc">
-      Schematic of an incoming beam, reflected light and transmitted light at a
-      stack of thin optical layers. The drawing is conceptual, not to scale.
+      Cross-section at normal incidence. Alternating high and low refractive
+      index films touch one another and the substrate. Incident and reflected
+      waves travel in opposite directions along the surface normal; arrows are
+      offset laterally for legibility. Transmission continues into the
+      substrate.
     </desc>
     <defs>
-      <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-        <path d="M30 0H0V30" fill="none" stroke="#dce6ed" stroke-width=".6" />
-      </pattern>
+      <marker
+        id="beam-arrow"
+        viewBox="0 0 10 10"
+        refX="8"
+        refY="5"
+        markerWidth="7"
+        markerHeight="7"
+        orient="auto-start-reverse"
+      >
+        <path d="M0 0 10 5 0 10Z" fill="#133eab" />
+      </marker>
     </defs>
-    <rect width="600" height="460" fill="#f2f6f9" />
-    <rect width="600" height="460" fill="url(#grid)" />
-    <g stroke="#9db7c8" stroke-width="1">
-      <path d="m95 278 252-98 177 91-252 99z" fill="#cedde8" />
-      <path d="m95 265 252-98 177 91-252 99z" fill="#a9c9da" />
-      <path d="m95 252 252-98 177 91-252 99z" fill="#dbe6ed" />
-      <path d="m95 239 252-98 177 91-252 99z" fill="#749fb9" />
-      <path d="m95 226 252-98 177 91-252 99z" fill="#e4edf3" />
-      <path d="m95 213 252-98 177 91-252 99z" fill="#a7c6db" />
-    </g>
-    <path
-      d="M144 51 294 207 442 53"
-      stroke="#255c8a"
-      fill="none"
-      stroke-width="3"
-    />
-    <path
-      d="m294 207 46 95 84 118"
-      stroke="#255c8a"
-      fill="none"
-      stroke-width="2"
-      stroke-dasharray="6 5"
-    />
-    <path
-      d="m265 169 8 17-17-8m156-94 17-9-7 17"
-      stroke="#255c8a"
-      fill="none"
-      stroke-width="2"
-    />
-    <path d="M294 66v279" stroke="#809aad" stroke-dasharray="3 6" />
-    <circle cx="294" cy="207" r="5" fill="#173f5c" />
-    <g fill="#23445c" font-family="Arial,sans-serif" font-size="14">
-      <text x="75" y="43">
-        INCIDENT LIGHT
+    <rect width="600" height="470" rx="4" fill="#f1f6ff" />
+    <text x="32" y="38" fill="#17315e" font-size="13" letter-spacing="2">
+      THIN-FILM OPTICS / CROSS-SECTION
+    </text>
+    <rect x="32" y="205" width="370" height="30" fill="#315dd5" />
+    <rect x="32" y="235" width="370" height="30" fill="#a9d9f3" />
+    <rect x="32" y="265" width="370" height="30" fill="#315dd5" />
+    <rect x="32" y="295" width="370" height="30" fill="#a9d9f3" />
+    <rect x="32" y="325" width="370" height="112" fill="#d2dced" />
+    <g fill="#17315e" font-size="16" font-family="Arial,sans-serif">
+      <text x="57" y="181">
+        Air
       </text>
-      <text x="400" y="43">
-        REFLECTION
+      <text x="426" y="226">
+        High index
       </text>
-      <text x="432" y="412">
-        TRANSMISSION
+      <text x="426" y="256">
+        Low index
       </text>
-      <text x="40" y="363">
-        MULTILAYER COATING
+      <text x="426" y="286">
+        High index
+      </text>
+      <text x="426" y="316">
+        Low index
+      </text>
+      <text x="426" y="382">
+        Substrate
+      </text>
+      <text x="88" y="83">
+        Incident
+      </text>
+      <text x="237" y="83">
+        Reflected
+      </text>
+      <text x="222" y="414">
+        Transmitted
       </text>
     </g>
-    <path d="m207 357-30-58" stroke="#537891" fill="none" />
+    <g stroke="#133eab" stroke-width="3" marker-end="url(#beam-arrow)">
+      <path d="M155 100V195" />
+      <path d="M277 195V100" />
+      <path d="M155 335V417" />
+    </g>
+    <path
+      d="M155 205V325"
+      stroke="#fff"
+      stroke-width="2"
+      stroke-dasharray="5 5"
+    />
+    <g stroke="#17315e" stroke-width="1">
+      <path d="M402 205H417M402 235H417M402 265H417M402 295H417M402 325H417" />
+    </g>
   </svg>
   <figcaption>
-    Light, shaped at each interface. Conceptual multilayer schematic.
+    Normal incidence on a dielectric multilayer. Layers are contiguous;
+    dimensions and arrow separation are schematic. Internal multiple reflections
+    are omitted.
   </figcaption>
 </figure>

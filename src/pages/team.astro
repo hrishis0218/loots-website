@@ -3,66 +3,85 @@ import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
 import { getCollection } from 'astro:content';
 import { path } from '../lib';
-const members = await getCollection('members');
+import roster from '../content/members.json';
+const members = (await getCollection('members')).sort(
+  (a, b) =>
+    roster.findIndex((m) => m.id === a.id) -
+    roster.findIndex((m) => m.id === b.id),
+);
 const groups = [
-  'Researchers',
-  'Research associates',
-  'Doctoral researchers',
-  'Former members',
+  'Scientific staff',
+  'Professional staff',
+  'Senior assistants',
+  'Assistants',
 ];
 ---
 
 <Layout title="Team">
   <PageIntro
-    title="The people behind the research."
-    eyebrow="Our team"
-    description="Researchers working across optical materials, experimental characterisation and theoretical nano-optics."
+    title="Laboratory members"
+    eyebrow="Staff directory"
+    description="Laboratory for Optics and Optical Thin Films · Division of Materials Physics · Ruđer Bošković Institute"
   />
-  <div class="wrap section">
+  <div class="wrap section directory">
     {groups.map((group) => (
       <section class="team-section">
         <h2>{group}</h2>
-        <div class="team-grid">
+        <div>
           {members
             .filter((m) => m.data.group === group)
             .map(({ data: m }) => (
-              <article class="member">
-                {m.photo ? (
-                  <img
-                    src={path(m.photo)}
-                    alt={m.name}
-                    width="120"
-                    height="120"
-                    loading="lazy"
-                  />
-                ) : (
-                  <div class="initials" aria-hidden="true">
-                    {m.name
-                      .split(' ')
-                      .map((w) => w[0])
-                      .slice(0, 2)
-                      .join('')}
+              <article class="directory-row">
+                <div>
+                  {m.photo && (
+                    <img
+                      src={path(m.photo)}
+                      alt={m.name}
+                      width="120"
+                      height="120"
+                      loading="lazy"
+                    />
+                  )}
+                  <h3>{m.name}</h3>
+                  <p class="member-role">{m.role}</p>
+                </div>
+                <div>
+                  {m.interests && <p class="specialisation">{m.interests}</p>}
+                  <div class="profile-links">
+                    {m.profile && <a href={m.profile}>IRB profile</a>}
+                    {m.links.map((link) => (
+                      <a href={link.url}>{link.label}</a>
+                    ))}
                   </div>
-                )}
-                <h3>{m.name}</h3>
-                {m.role && <p>{m.role}</p>}
-                {m.interests && <p>{m.interests}</p>}
-                {m.email && (
-                  <p>
+                </div>
+                <div class="member-contact">
+                  {m.email && (
                     <a class="email" href={`mailto:${m.email}`}>
                       {m.email}
                     </a>
-                  </p>
-                )}
-                {m.profile && (
-                  <a class="text-link" href={m.profile}>
-                    Institutional profile
-                  </a>
-                )}
+                  )}
+                  {m.phone && (
+                    <a
+                      href={`tel:${m.phone.split(' ext.')[0].replace(/\s/g, '')}`}
+                    >
+                      {m.phone}
+                    </a>
+                  )}
+                </div>
               </article>
             ))}
         </div>
       </section>
     ))}
+    <section class="former-members">
+      <h2>Former members</h2>
+      <ul>
+        {members
+          .filter((m) => m.data.group === 'Former members')
+          .map((m) => (
+            <li>{m.data.name}</li>
+          ))}
+      </ul>
+    </section>
   </div>
 </Layout>

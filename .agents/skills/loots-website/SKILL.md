@@ -23,7 +23,7 @@ White/off-white backgrounds; charcoal text; subtle navy and interference-blue ac
 Facilities may include thin-film deposition, chemical nanoparticle synthesis, spectrophotometry, ellipsometry and electromagnetic modelling; verify exact instruments before publishing.
 
 ## Team roster — verify titles and public details
-Jordi Sancho Parramon (department head; do not assume lab-head title); Stefano A. Mezzasalma; Vesna Janicki; Vesna Blažek Bregović; Ismail Abdelhamid Mohamed Ibrahim; Hrishikesh Kamble; Isuf Tredhaku; Ivan Petranović. Former members: Petar Pervan, Elizabeth Hedl, Matej Bubas, Boris Okorn, Nirmala D’Souza. Use existing portraits if filenames and identities match. Never invent phone, office, academic profile, photo, research interests or email.
+Jordi Sancho Parramon (department head; do not assume lab-head title); Stefano A. Mezzasalma; Vesna Janicki; Vesna Blažek Bregović; Matej Bubaš (current permanent member); Ismail Abdelhamid Mohamed Ibrahim; Hrishikesh Kamble; Isuf Tredhaku; Ivan Petranović. Former members: Petar Pervan, Elizabeth Hedl, Boris Okorn, Nirmala D'Souza. Use existing portraits if filenames and identities match. Never invent phone, office, academic profile, photo, research interests or email.
 
 ## Projects — authoritative facts and editorial treatment
 Store records in Astro content collections with title, acronym, PI, start/end dates, funding agency, grant code, status, summary, source URLs, and optional image. Active/completed status should follow dates and authoritative records; do not assert ongoing funding from old grants.
@@ -53,3 +53,11 @@ Keep content separate from presentation. Prefer Astro content collections for pr
 5. Configure GitHub Pages workflow, base path and README.
 6. Commit and push only to verified authorised repository; never force-push.
 7. Report delivered pages, tests, deployment URL (only if confirmed), and unresolved data requests.
+
+## Scientific and design correction (23 November 2026)
+
+The latest user brief supersedes the original kit: Matej Bubaš is a CURRENT PERMANENT member. Never move him to former members. Use an academic directory grouped by institutional position. Verified emails, ORCIDs and profile evidence are in members.json.
+
+Describe optical thin-film materials, metal–dielectric nanocomposites, plasmonics, coatings and electromagnetic modelling specifically. Use white/navy/cobalt with selective cyan/violet. The coating schematic must show contiguous layers on a substrate with physically consistent beams. Home news uses real dates, pauses on hover/focus and by button, and respects reduced motion. Keep detailed funding on Projects; do not overemphasise POTENTIALS.
+
+The bibliography has 45 verified records through 2026, with per-record metadata sources and laboratory connection. Equipment is a validated collection: separate LOOTS, shared IRB, documented experimental systems with unconfirmed custody, collaborators and software. Never infer ownership from a paper. Consult docs/MISSING_INFORMATION.md for unconfirmed fields.

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "vvase",
+    "group": "At LOOTS",
+    "name": "V-VASE spectroscopic ellipsometer",
+    "manufacturer": "J.A. Woollam Co., Inc.",
+    "model": "Woollam V-VASE",
+    "location": "LOOTS, Ruđer Bošković Institute · Bijenička cesta 54, R2",
+    "range": "0.57–5 eV (approximately 250–2175 nm) in the published Al-island-film study; measurements at 45°, 55° and 65°.",
+    "description": "Variable-angle spectroscopic ellipsometry for film thickness and dielectric-function analysis. Reflection and transmission measurements complement model fitting for metals, dielectrics and composite films.",
+    "note": "CroRIS identifies the laboratory location; the IRB equipment record names Jordi Sancho Parramon as contact. The spectral interval above is a published experiment, not a certified specification for every configuration.",
+    "sources": [
+      {
+        "label": "IRB equipment record",
+        "url": "https://www.irb.hr/eng/Research/Capital-equipment/Spektroskopski-elipsometar-Woollam-VASE"
+      },
+      {
+        "label": "CroRIS location record",
+        "url": "https://www.croris.hr/oprema/oprema/32?lang=hr"
+      },
+      {
+        "label": "Published measurements",
+        "url": "https://www.mdpi.com/2079-6412/13/6/1073"
+      }
+    ]
+  },
+  {
+    "id": "sem",
+    "group": "Shared facilities at IRB",
+    "name": "Field-emission scanning electron microscope",
+    "manufacturer": "JEOL",
+    "model": "JSM-7000F · Oxford Instruments EDS",
+    "location": "IRB, Laboratory for Synthesis of New Materials · X / basement / 002A",
+    "range": "10–500,000× magnification (IRB instrument and service records).",
+    "description": "Surface morphology, particle-size distributions and film structure; energy-dispersive X-ray spectroscopy supports elemental analysis. This is an Institute facility outside LOOTS.",
+    "note": "Access is arranged with the instrument’s responsible laboratory. Published voltage and resolution specifications differ between IRB records; request the current configuration before planning measurements.",
+    "sources": [
+      {
+        "label": "IRB equipment record",
+        "url": "https://www.irb.hr/eng/Research/Capital-equipment/Field-Emission-Scanning-Electron-Microscope-JSM-7000F"
+      },
+      {
+        "label": "Responsible laboratory and service",
+        "url": "https://www.irb.hr/Zavodi/Zavod-za-kemiju-materijala/Laboratorij-za-sintezu-novih-materijala/Usluge/Analiza-materijala-pretraznim-elektronskim-mikroskopom"
+      }
+    ]
+  },
+  {
+    "id": "varian",
+    "group": "Experimental systems documented in LOOTS publications",
+    "name": "Electron-beam evaporation system",
+    "manufacturer": "Varian",
+    "model": "Modified deposition chamber; model not specified",
+    "location": "Current equipment location and custody require laboratory confirmation",
+    "range": "The 2023 Al-film study reports a base pressure of 10⁻⁶ Torr, 220 °C substrate preheating and a 0.5 Å/s deposition rate. These are experimental settings.",
+    "description": "Sequential deposition of metal and dielectric layers. A quartz-crystal monitor tracks deposited mass thickness; substrate heating and annealing control film morphology.",
+    "note": "Repeatedly documented in LOOTS thin-film research. Publication evidence confirms use, but does not establish present ownership or operating limits.",
+    "sources": [
+      {
+        "label": "Deposition method, 2023",
+        "url": "https://www.mdpi.com/2079-6412/13/6/1073"
+      },
+      {
+        "label": "Multilayer fabrication, 2011",
+        "url": "https://fulir.irb.hr/1551/1/OE-2011-Janicki-Design%20and%20production%20of%20bicolour%20coatings.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lambda25",
+    "group": "Experimental systems documented in LOOTS publications",
+    "name": "UV–visible spectrophotometer",
+    "manufacturer": "PerkinElmer",
+    "model": "Lambda 25",
+    "location": "Current equipment location and custody require laboratory confirmation",
+    "range": "250–1100 nm in the 2023 Al-film study: transmission at normal incidence and reflection at 6°.",
+    "description": "Spectral transmittance and reflectance measurements of thin films, used alongside ellipsometry to constrain optical models.",
+    "note": "The range and geometry describe the cited study. Current accessories, calibrated range and availability are not established by that paper.",
+    "sources": [
+      {
+        "label": "Spectrophotometry method, 2023",
+        "url": "https://www.mdpi.com/2079-6412/13/6/1073"
+      }
+    ]
+  },
+  {
+    "id": "efad",
+    "group": "Experimental systems documented in LOOTS publications",
+    "name": "Electric-field-assisted dissolution setup",
+    "manufacturer": null,
+    "model": "Research setup; component models not reported",
+    "location": "Current setup inventory requires laboratory confirmation",
+    "range": "The cited study applies 200–500 V at 200 °C; these are process conditions, not rated limits.",
+    "description": "Thermal poling with electrodes drives metal dissolution and ionic redistribution in metal–dielectric films on glass. Used to alter nanoparticle populations and the effective optical response.",
+    "note": "The publication describes sample heating, electrode contact and applied DC voltage; it does not identify commercial component models.",
+    "sources": [
+      {
+        "label": "Experimental setup and ellipsometry",
+        "url": "https://fulir.irb.hr/5604/1/OIC%20JSP%20BO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fib",
+    "group": "Collaborator facilities",
+    "name": "Focused-ion-beam nanostructuring",
+    "manufacturer": null,
+    "model": "Not specified in the project record",
+    "location": "University of Maribor, Slovenia · project collaboration",
+    "range": null,
+    "description": "Focused-ion-beam patterning was used in the completed optical-metasurfaces collaboration, combining LOOTS thin-film expertise with nanostructuring at Maribor.",
+    "note": "Partner capability documented for this project; not an instrument owned by LOOTS or a claim of current routine access.",
+    "sources": [
+      {
+        "label": "Institutional project description",
+        "url": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Projects/Optical-metasurfaces-fabricated-by-focused-ion-beam"
+      }
+    ]
+  },
+  {
+    "id": "wvase",
+    "group": "Optical modelling and software",
+    "name": "Ellipsometric analysis and nano-optical calculations",
+    "manufacturer": "J.A. Woollam (WVASE)",
+    "model": "WVASE; published version unspecified",
+    "location": "Software use documented in LOOTS research",
+    "range": null,
+    "description": "WVASE is documented for fitting ellipsometric measurements and extracting film thickness and optical constants. Laboratory publications also use electromagnetic and density-functional calculations to connect nanoparticle geometry and alloy composition with optical response.",
+    "note": "Published software use does not establish current licence availability. No unverified commercial simulation package or computing hardware is listed.",
+    "sources": [
+      {
+        "label": "WVASE analysis method",
+        "url": "https://fulir.irb.hr/5604/1/OIC%20JSP%20BO.pdf"
+      },
+      {
+        "label": "Alloy modelling",
+        "url": "https://doi.org/10.1021/acs.jpcc.1c05910"
+      },
+      {
+        "label": "Plasmonic transition modelling",
+        "url": "https://doi.org/10.1103/718h-fn18"
+      }
+    ]
+  }
+]

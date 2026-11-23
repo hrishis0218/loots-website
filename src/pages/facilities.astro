@@ -1,66 +1,75 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
+import { getCollection } from 'astro:content';
 import { path } from '../lib';
-const capabilities = [
-  [
-    'Thin-film deposition',
-    'Preparation of single layers and multilayer coatings, including metals and oxides. Applications include mirrors, antireflective coatings and beam splitters.',
-  ],
-  [
-    'Optical spectroscopy & spectrophotometry',
-    'Measurement of reflectance, transmittance and absorption in the ultraviolet to near-infrared range, supporting the characterisation of films and optical components.',
-  ],
-  [
-    'Spectroscopic ellipsometry',
-    'Optical modelling and ellipsometric characterisation of thin films and metal island films, including the determination of effective optical constants and thickness.',
-  ],
-  [
-    'Nanoparticle synthesis & characterisation',
-    'Research into the formation, growth and optical response of nanoparticles. POTENTIALS combines synthesis experiments at partner laboratories with theory and modelling at RBI.',
-  ],
-  [
-    'Electromagnetic simulations',
-    'Numerical study of light–matter interactions in nanoparticles and structured optical materials, connecting geometry and composition to optical behaviour.',
-  ],
+const equipment = await getCollection('equipment');
+const groups = [
+  'At LOOTS',
+  'Shared facilities at IRB',
+  'Experimental systems documented in LOOTS publications',
+  'Collaborator facilities',
+  'Optical modelling and software',
 ];
 ---
 
 <Layout title="Facilities">
   <PageIntro
-    title="From fabrication to understanding."
-    eyebrow="Facilities & methods"
-    description="Experimental and computational capabilities supporting the design and study of optical thin films."
+    title="Thin-film preparation and optical characterisation"
+    eyebrow="Facilities"
+    description="Instruments, experimental systems and modelling tools used in laboratory research, with locations and sources identified for each entry."
   />
-  <div class="wrap section split">
-    <div>
-      {capabilities.map(([title, description]) => (
-        <section class="publication">
-          <h2 style="font-size:1.8rem">{title}</h2>
-          <p>{description}</p>
-        </section>
-      ))}
-    </div>
-    <aside class="side-panel">
-      <p class="eyebrow">Work with us</p>
-      <h2>Thin-film fabrication & optical characterisation</h2>
+  <div class="wrap section">
+    {groups.map((group) => (
+      <section class="equipment-section">
+        <h2>{group}</h2>
+        {equipment
+          .filter((e) => e.data.group === group)
+          .map(({ id, data: e }) => (
+            <article class="equipment" id={id}>
+              <div>
+                <h3>{e.name}</h3>
+                <p class="meta">{e.location}</p>
+              </div>
+              <div>
+                <dl>
+                  {e.manufacturer && (
+                    <>
+                      <dt>Manufacturer</dt>
+                      <dd>{e.manufacturer}</dd>
+                    </>
+                  )}
+                  <dt>Model / system</dt>
+                  <dd>{e.model}</dd>
+                  {e.range && (
+                    <>
+                      <dt>Documented range</dt>
+                      <dd>{e.range}</dd>
+                    </>
+                  )}
+                </dl>
+                <p>{e.description}</p>
+                <p class="meta">{e.note}</p>
+                <div class="profile-links">
+                  {e.sources.map((s) => (
+                    <a href={s.url}>{s.label}</a>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
+      </section>
+    ))}
+    <aside class="side-panel equipment-enquiry">
+      <h2>Discuss a measurement or coating</h2>
       <p>
-        Discuss your material, measurement range and research requirements with
-        the laboratory.
+        Contact the laboratory with your sample material, spectral range and
+        measurement requirements to establish the appropriate instrument and
+        access arrangements.
       </p>
       <a class="button" href={path('contact/')}>
-        Contact the laboratory
+        Contact LOOTS
       </a>
-      <p style="margin-top:25px">
-        <a href="https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Services/Thin-film-fabrication-Optical-characterization">
-          Institutional service description
-        </a>
-      </p>
-      <p>
-        <a href="https://fulir.irb.hr/11757/">
-          Ellipsometry and optical characterisation study
-        </a>
-      </p>
     </aside>
   </div>
 </Layout>

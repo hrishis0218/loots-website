@@ -26,8 +26,16 @@ For videos, use an approved MP4/WebM with a local poster and captions where spee
 
 Verify bibliographic metadata against DOI/publisher/CroRIS/FULIR. Do not infer results from aims. Cite source URLs in records. METACUC is the 2020–2024 metal-composites project, not an additional duplicate grant. The separate doctoral-training record DOK-2021-02-7236 must not be conflated with IP-2019-04-5424.
 
-The user roster takes precedence over stale institutional membership: Matej Bubaš is treated as a former member per the agent kit. Jordi is not labelled laboratory head; titles conflict between the supplied brief and the institutional page. See MISSING_INFORMATION.
+The latest user correction supersedes the original kit: Matej Bubaš is a current permanent member. Jordi is not labelled laboratory head; leadership titles conflict between the original brief and the institutional page. See MISSING_INFORMATION.
 
 ## Optional CMS evaluation
 
 [Pages CMS](https://pagescms.org/docs/) can edit GitHub-backed content and media without changing this static deployment architecture. Its GitHub sign-in, repository permissions and a real save/build round trip have not been verified for this repository. Consequently no `.pages.yml` or nonfunctional admin UI is installed. Direct GitHub editing is the supported workflow. Add a CMS only after authentication and editing have been verified with the owner.
+
+## Revised structured fields
+
+Member groups: Scientific staff, Professional staff, Senior assistants, Assistants, Former members. Public phone is optional; links contain verified label/url pairs; evidence records identity and specialisation sources. Missing fields are omitted, not filled with guessed identities.
+
+Equipment is in src/content/equipment.json, validated by the equipment collection. Every record has a location/status group and source links. Range statements must distinguish reported experiment settings from rated instrument specifications.
+
+Publications include connection and metadataSources for review. Use full publisher author lists and deduplicate DOI case-insensitively. Journal issue year governs grouping. News may report publications using the actual publication date, clearly labelled as such. Do not refresh old dates.

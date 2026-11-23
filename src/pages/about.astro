@@ -1,82 +1,75 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
-import Funding from '../components/Funding.astro';
 import site from '../content/site.json';
 import { path } from '../lib';
 ---
 
 <Layout title="About">
   <PageIntro
-    title="A laboratory for light & matter."
+    title="Optical thin films and nanostructured materials"
     eyebrow="About LOOTS"
-    description="Optical materials and electromagnetic structures, studied through fabrication, characterisation and numerical modelling."
+    description="The Laboratory for Optics and Optical Thin Films is part of the Division of Materials Physics at the Ruđer Bošković Institute in Zagreb, Croatia."
   />
   <section class="wrap section split">
     <div class="prose">
-      <h2>Our laboratory</h2>
+      <h2>Optical properties through material structure</h2>
       <p>
-        The Laboratory for Optics and Optical Thin Films is part of the Division
-        of Materials Physics at the Ruđer Bošković Institute in Zagreb, Croatia.
+        We investigate how the composition and nanostructure of thin films
+        determine their dielectric response. Metal–dielectric nanocomposites and
+        discontinuous metal films are central to this work: the size, shape,
+        separation and composition of their metallic inclusions control
+        plasmonic resonances and optical losses.
       </p>
       <p>
-        Our scientific focus spans optical thin-film materials, coatings and
-        electromagnetic structures, and numerical modelling in nano-optics. We
-        connect the structure of materials with their optical response, from
-        individual nanoparticles to multilayer systems.
+        Deposition conditions, thermal annealing, alloying and
+        electric-field-assisted dissolution provide different ways to modify
+        these structures. Our research connects these processing routes to
+        measured changes in reflection, transmission, absorption and refractive
+        index.
       </p>
-      <h2>Our research approach</h2>
+      <h2>Coatings and electromagnetic structures</h2>
       <p>
-        Design, fabrication and optical characterisation inform one another.
-        Experiments establish how materials respond to light; theoretical and
-        numerical work helps explain that response and guide the design of new
-        structures.
+        We design and characterise optical coatings, from dielectric multilayers
+        to absorbing metal–dielectric structures. Work on ultrathin infrared
+        coatings, asymmetric resonators and patterned surfaces examines how
+        material response and interference can be combined within a coating.
       </p>
       <p>
-        The Institute lists laboratory services in coating design, thin-film
-        deposition and optical characterisation, including measurements of
-        reflection, transmission and absorption.
+        Thin-film preparation and spectroscopic ellipsometry allow us to test
+        optical models against fabricated samples. Optical measurements help
+        resolve film thickness and effective dielectric functions, including the
+        consequences of morphology and post-deposition treatment.
       </p>
-      <a href={site.labUrl}>Read the institutional laboratory profile</a>
+      <h2>Numerical modelling in nano-optics</h2>
+      <p>
+        Electromagnetic calculations address plasmonic nanoparticles,
+        metasurfaces, optical trapping and strongly focused fields. Recent work
+        relates nanoparticle geometry to extinction resonances and uses
+        electronic-structure calculations to investigate absorption and hot
+        carriers in metal alloys.
+      </p>
+      <p>
+        These activities connect the optical behaviour of individual
+        nanostructures with that of the films and coatings they form.
+      </p>
+      <a href={site.labUrl}>Institutional laboratory profile</a>
     </div>
     <aside class="side-panel">
-      <p class="eyebrow">At the Institute</p>
+      <p class="eyebrow">LOOTS</p>
       <h2>{site.institution}</h2>
       <p>{site.division}</p>
       <p>{site.address}</p>
-      <a class="text-link" href={path('team/')}>
-        Meet the team
-      </a>
+      <p>
+        <a href={path('team/')}>Staff directory</a>
+      </p>
+      <p>
+        <a href={path('facilities/')}>Facilities</a>
+      </p>
+      <p>
+        <a href={path('publications/')}>Published research</a>
+      </p>
+      <a href={path('projects/')}>Projects and funding</a>
     </aside>
   </section>
-  <section class="pale">
-    <div class="wrap section split">
-      <div>
-        <p class="eyebrow">Working together</p>
-        <h2>
-          Research across disciplines
-          <br />
-          and borders.
-        </h2>
-      </div>
-      <div class="prose">
-        <p>
-          POTENTIALS brings together theoretical work at RBI with experiments at
-          CFM in Spain and INRS in Canada. Earlier metasurface research combined
-          the laboratory’s thin-film expertise with focused-ion-beam
-          nanostructuring at the University of Maribor.
-        </p>
-        <p>
-          These collaborations connect materials preparation, optical
-          measurements and modelling around shared scientific questions.
-        </p>
-        <a href={path('projects/')}>
-          Explore collaborations through our projects
-        </a>
-      </div>
-    </div>
-  </section>
-  <div class="wrap section">
-    <Funding />
-  </div>
 </Layout>

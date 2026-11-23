@@ -1,18 +1,47 @@
 [
   {
-    "id": "ag-infrared",
+    "id": "10-1016-j-optmat-2025-117765",
     "title": "Tuning the optical properties of Ag layers in the infrared region via thermally induced ion diffusion",
-    "authors": ["Hrishikesh Kamble", "Jordi Sancho-Parramon", "Vesna Janicki"],
+    "authors": ["H. Kamble", "J. Sancho-Parramon", "V. Janicki"],
     "year": 2026,
     "journal": "Optical Materials",
     "volume": "171",
     "pages": "117765",
     "doi": "10.1016/j.optmat.2025.117765",
-    "source": "https://www.croris.hr/projekti/projekt/14872",
-    "featured": true
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": true,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.optmat.2025.117765",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
   },
   {
-    "id": "nanoparticle-absorption",
+    "id": "10-1103-718h-fn18",
+    "title": "Geometro-optical depolarization manifold as an organizing principle for plasmonic transitions",
+    "authors": [
+      "Isuf Tredhaku",
+      "Ana Sánchez-Iglesias",
+      "Ivan Petranović",
+      "Marek Grzelczak",
+      "Jordi Sancho-Parramon",
+      "Stefano A. Mezzasalma"
+    ],
+    "year": 2026,
+    "journal": "Physical Review A",
+    "volume": "114",
+    "pages": "043521",
+    "doi": "10.1103/718h-fn18",
+    "source": "https://journals.aps.org/pra/abstract/10.1103/718h-fn18",
+    "featured": true,
+    "connection": "Publisher explicitly identifies LOOTS affiliations for Tredhaku, Petranović, Sancho-Parramon and Mezzasalma.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1103/718h-fn18",
+      "https://journals.aps.org/pra/abstract/10.1103/718h-fn18"
+    ]
+  },
+  {
+    "id": "10-1063-5-0275249",
     "title": "Maximizing nanoparticle light absorption: Size, geometry, and a prospect for metal alloys",
     "authors": ["M. Bubaš", "J. Sancho-Parramon"],
     "year": 2025,
@@ -20,11 +49,114 @@
     "volume": "163",
     "pages": "084714",
     "doi": "10.1063/5.0275249",
-    "source": "https://www.croris.hr/projekti/projekt/14872",
-    "featured": true
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": true,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1063/5.0275249",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
   },
   {
-    "id": "bimetal",
+    "id": "10-1002-adom-202501006",
+    "title": "Size Effect on Photothermal Heating Ability of Gold Bipyramids",
+    "authors": [
+      "Aadesh Mohan Naik",
+      "Ana Sánchez‐Iglesias",
+      "José Luis Montaño‐Priede",
+      "Nirmala Maria D'souza",
+      "Jordi Sancho‐Parramon",
+      "Stefano A. Mezzasalma",
+      "Anish Rao",
+      "Marek Grzelczak"
+    ],
+    "year": 2025,
+    "journal": "Advanced Optical Materials",
+    "volume": "13",
+    "pages": "e01006",
+    "doi": "10.1002/adom.202501006",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1002/adom.202501006",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acsanm-5c01061",
+    "title": "Ge and Core/Shell Ge/Al Quantum Dot Lattices in Amorphous SiC Matrix for Application in Photo- and Thermosensitive Devices",
+    "authors": [
+      "Marija Tkalčević",
+      "Matej Bubaš",
+      "Jordi Sancho-Parramon",
+      "Ivana Periša",
+      "Krešimir Salamon",
+      "Sigrid Bernstorff",
+      "Iva Bogdanović Radović",
+      "Georgios Provatas",
+      "Robert Peter",
+      "Maja Mičetić"
+    ],
+    "year": 2025,
+    "journal": "ACS Applied Nano Materials",
+    "volume": "8",
+    "pages": "10395-10408",
+    "doi": "10.1021/acsanm.5c01061",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acsanm.5c01061",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1364-josaa-566059",
+    "title": "Compact formulation of the transparent-absorbing isotropic interface electromagnetic problem: erratum",
+    "authors": [
+      "Salvador Bosch",
+      "Josep Ferré-Borrull",
+      "Jordi Sancho-Parramon",
+      "Oriol Arteaga"
+    ],
+    "year": 2025,
+    "journal": "Journal of the Optical Society of America A",
+    "volume": "42",
+    "pages": "772-772",
+    "doi": "10.1364/josaa.566059",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1364/josaa.566059",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-ijbiomac-2025-144741",
+    "title": "Towards a universal size distribution in a polymer network. Implications for drug delivery and plasmonic nanoparticle transport phenomena in polysaccharide and synthetic hydrogels",
+    "authors": [
+      "Stefano A. Mezzasalma",
+      "Michela Abrami",
+      "Gabriele Grassi",
+      "Mario Grassi"
+    ],
+    "year": 2025,
+    "journal": "International Journal of Biological Macromolecules",
+    "volume": "317",
+    "pages": "144741",
+    "doi": "10.1016/j.ijbiomac.2025.144741",
+    "source": "https://www.croris.hr/projekti/projekt/11787",
+    "featured": false,
+    "connection": "Listed as a POTENTIALS project output in CroRIS; nanoparticle transport in polymer networks.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.ijbiomac.2025.144741",
+      "https://www.croris.hr/projekti/projekt/11787"
+    ]
+  },
+  {
+    "id": "10-1016-j-jnoncrysol-2023-122739",
     "title": "Electric field-assisted dissolution of bimetal-dielectric multilayer systems",
     "authors": [
       "Petar Pervan",
@@ -37,11 +169,175 @@
     "volume": "625",
     "pages": "122739",
     "doi": "10.1016/j.jnoncrysol.2023.122739",
-    "source": "https://www.sciencedirect.com/science/article/abs/pii/S002230932300604X",
-    "featured": false
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.jnoncrysol.2023.122739",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
   },
   {
-    "id": "al-islands",
+    "id": "10-3390-surfaces7020023",
+    "title": "Optical Characteristics of Directly Deposited Gold Nanoparticle Films",
+    "authors": [
+      "Jordi Sancho Parramon",
+      "Tilen Švarc",
+      "Peter Majerič",
+      "Žiga Jelen",
+      "Rebeka Rudolf"
+    ],
+    "year": 2024,
+    "journal": "Surfaces",
+    "volume": "7",
+    "pages": "369-379",
+    "doi": "10.3390/surfaces7020023",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/surfaces7020023",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acs-jpcc-3c07135",
+    "title": "Hot Carrier Distribution Engineering by Alloying: Picking Elements for the Desired Purposes",
+    "authors": ["Matej Bubaš", "Jordi Sancho-Parramon"],
+    "year": 2024,
+    "journal": "The Journal of Physical Chemistry C",
+    "volume": "128",
+    "pages": "3924-3934",
+    "doi": "10.1021/acs.jpcc.3c07135",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acs.jpcc.3c07135",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acs-jpclett-4c00582",
+    "title": "Quantifying Shape Transition in Anisotropic Plasmonic Nanoparticles through Geometric Inversion. Application to Gold Bipyramids",
+    "authors": [
+      "José Luis Montaño-Priede",
+      "Ana Sánchez-Iglesias",
+      "Stefano Antonio Mezzasalma",
+      "Jordi Sancho-Parramon",
+      "Marek Grzelczak"
+    ],
+    "year": 2024,
+    "journal": "The Journal of Physical Chemistry Letters",
+    "volume": "15",
+    "pages": "3914-3922",
+    "doi": "10.1021/acs.jpclett.4c00582",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acs.jpclett.4c00582",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-optmat-2024-115129",
+    "title": "Evolution of optical properties of Au thin films with thermal annealing",
+    "authors": [
+      "Elizabeth Hedl",
+      "Vesna Blažek Bregović",
+      "Iva Šrut Rakić",
+      "Alexander Bergmann",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2024,
+    "journal": "Optical Materials",
+    "volume": "150",
+    "pages": "115129",
+    "doi": "10.1016/j.optmat.2024.115129",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.optmat.2024.115129",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1364-ol-529572",
+    "title": "A coating design to rule them all: asymmetric Fabry–Perot resonators with diverse optical response based on Au films with high-temperature sensitivity",
+    "authors": [
+      "Elizabeth Hedl",
+      "Željko Samec",
+      "Vesna Blažek Bregović",
+      "Alexander Bergmann",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2024,
+    "journal": "Optics Letters",
+    "volume": "49",
+    "pages": "4102-4105",
+    "doi": "10.1364/ol.529572",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1364/ol.529572",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-3390-bios14110522",
+    "title": "Binding of Glutamic Acid to Silver and Gold Nanoparticles Investigated by Surface-Enhanced Raman Spectroscopy",
+    "authors": [
+      "Vlasta Mohaček-Grošev",
+      "Marko Škrabić",
+      "Hrvoje Gebavi",
+      "Vesna Blažek Bregović",
+      "Ivan Marić",
+      "Vincenzo Amendola",
+      "Jože Grdadolnik"
+    ],
+    "year": 2024,
+    "journal": "Biosensors",
+    "volume": "14",
+    "pages": "522",
+    "doi": "10.3390/bios14110522",
+    "source": "https://www.mdpi.com/2079-6374/14/11/522",
+    "featured": false,
+    "connection": "Publisher affiliation 3 explicitly identifies LOOTS for Vesna Blažek Bregović; SERS with metal nanoparticles.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/bios14110522",
+      "https://www.mdpi.com/2079-6374/14/11/522"
+    ]
+  },
+  {
+    "id": "10-1016-j-optmat-2022-113237",
+    "title": "Optical properties of annealed nearly percolated Au thin films",
+    "authors": [
+      "Elizabeth Hedl",
+      "Vesna Blažek Bregović",
+      "Iva Šrut Rakić",
+      "Šimun Mandić",
+      "Željko Samec",
+      "Alexander Bergmann",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2023,
+    "journal": "Optical Materials",
+    "volume": "135",
+    "pages": "113237",
+    "doi": "10.1016/j.optmat.2022.113237",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.optmat.2022.113237",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-3390-coatings13061073",
     "title": "Optical Characterization of Al Island Films: A Round Robin Test",
     "authors": [
       "Jordi Sancho-Parramon",
@@ -55,11 +351,666 @@
     ],
     "year": 2023,
     "journal": "Coatings",
-    "volume": "13 (6)",
+    "volume": "13",
     "pages": "1073",
     "doi": "10.3390/coatings13061073",
-    "source": "https://fulir.irb.hr/11757/",
-    "featured": true
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/coatings13061073",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-jnoncrysol-2023-122232",
+    "title": "Modelling of concentration profiles in thermally poled glasses and correlation with refractive index profiles",
+    "authors": [
+      "Petar Pervan",
+      "Jordi Sancho-Parramon",
+      "Boris Okorn",
+      "Vesna Janicki"
+    ],
+    "year": 2023,
+    "journal": "Journal of Non-Crystalline Solids",
+    "volume": "608",
+    "pages": "122232",
+    "doi": "10.1016/j.jnoncrysol.2023.122232",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.jnoncrysol.2023.122232",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-snb-2023-133326",
+    "title": "Unifying stability and plasmonic properties in hybrid nanoislands: Au–Ag synergistic effects and application in SERS",
+    "authors": [
+      "Matej Bubaš",
+      "Ivana Fabijanić",
+      "Adriana Kenđel",
+      "Snežana Miljanić",
+      "Maria Chiara Spadaro",
+      "Jordi Arbiol",
+      "Vesna Janicki",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2023,
+    "journal": "Sensors and Actuators B: Chemical",
+    "volume": "380",
+    "pages": "133326",
+    "doi": "10.1016/j.snb.2023.133326",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.snb.2023.133326",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-3390-nano13060992",
+    "title": "Asymmetrical Plasmon Distribution in Hybrid AuAg Hollow/Solid Coded Nanotubes",
+    "authors": [
+      "Aziz Genç",
+      "Javier Patarroyo",
+      "Jordi Sancho-Parramon",
+      "Raul Arenal",
+      "Neus G. Bastús",
+      "Victor Puntes",
+      "Jordi Arbiol"
+    ],
+    "year": 2023,
+    "journal": "Nanomaterials",
+    "volume": "13",
+    "pages": "992",
+    "doi": "10.3390/nano13060992",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/nano13060992",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1002-adma-202302987",
+    "title": "Light‐Driven Self‐Oscillation of Thermoplasmonic Nanocolloids",
+    "authors": [
+      "Stefano A. Mezzasalma",
+      "Joscha Kruse",
+      "Stefan Merkens",
+      "Eneko Lopez",
+      "Andreas Seifert",
+      "Roberto Morandotti",
+      "Marek Grzelczak"
+    ],
+    "year": 2023,
+    "journal": "Advanced Materials",
+    "volume": "35",
+    "pages": "2302987",
+    "doi": "10.1002/adma.202302987",
+    "source": "https://fulir.irb.hr/9336/",
+    "featured": false,
+    "connection": "Publisher gives LOOTS affiliation for Stefano A. Mezzasalma; thermoplasmonic nanocolloids.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1002/adma.202302987",
+      "https://fulir.irb.hr/9336/"
+    ]
+  },
+  {
+    "id": "10-1364-josaa-466318",
+    "title": "Compact formulation of the transparent–absorbing isotropic interface electromagnetic problem",
+    "authors": [
+      "Salvador Bosch",
+      "Josep Ferré-Borrull",
+      "Jordi Sancho-Parramon",
+      "Oriol Arteaga"
+    ],
+    "year": 2022,
+    "journal": "Journal of the Optical Society of America A",
+    "volume": "39",
+    "pages": "1774-1781",
+    "doi": "10.1364/josaa.466318",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1364/josaa.466318",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-jnoncrysol-2022-121715",
+    "title": "Electric field assisted dissolution of metal films on coated soda-lime glass",
+    "authors": [
+      "Boris Okorn",
+      "Jordi Sancho-Parramon",
+      "Petar Pervan",
+      "Vesna Janicki"
+    ],
+    "year": 2022,
+    "journal": "Journal of Non-Crystalline Solids",
+    "volume": "591",
+    "pages": "121715",
+    "doi": "10.1016/j.jnoncrysol.2022.121715",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.jnoncrysol.2022.121715",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-surfin-2022-102158",
+    "title": "Glass poling as a substrate surface pre-treatment for in situ metal nanoparticle formation by reduction of metal salt",
+    "authors": [
+      "TamilSelvi Selvam",
+      "Petar Pervan",
+      "Jordi Sancho-Parramon",
+      "Maria Chiara Spadaro",
+      "Jordi Arbiol",
+      "Vesna Janicki"
+    ],
+    "year": 2022,
+    "journal": "Surfaces and Interfaces",
+    "volume": "33",
+    "pages": "102158",
+    "doi": "10.1016/j.surfin.2022.102158",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.surfin.2022.102158",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1364-ol-443106",
+    "title": "Optical microstructures based on surface-selective growth of Ag nanoparticles on thermally poled soda-lime glass",
+    "authors": [
+      "TamilSelvi Selvam",
+      "Ivana Fabijanić",
+      "Jordi Sancho-Parramon",
+      "Petar Pervan",
+      "Vesna Janicki"
+    ],
+    "year": 2022,
+    "journal": "Optics Letters",
+    "volume": "47",
+    "pages": "1367-1370",
+    "doi": "10.1364/ol.443106",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1364/ol.443106",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-mssp-2022-106591",
+    "title": "A versatile technique for micro and nano structuring of conductive thin metal layers using electric field assisted dissolution",
+    "authors": [
+      "Ivana Fabijanić",
+      "Boris Okorn",
+      "Pavo Dubček",
+      "Jordi Sancho-Parramon",
+      "Vesna Janicki"
+    ],
+    "year": 2022,
+    "journal": "Materials Science in Semiconductor Processing",
+    "volume": "144",
+    "pages": "106591",
+    "doi": "10.1016/j.mssp.2022.106591",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.mssp.2022.106591",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-surfin-2021-101483",
+    "title": "Hollow metal island films as plasmonic sensors produced by galvanic replacement",
+    "authors": [
+      "Ivana Fabijanić",
+      "Maja Mičetić",
+      "Matej Bubaš",
+      "Vesna Janicki",
+      "Sigrid Bernstorff",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2021,
+    "journal": "Surfaces and Interfaces",
+    "volume": "27",
+    "pages": "101483",
+    "doi": "10.1016/j.surfin.2021.101483",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.surfin.2021.101483",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-micromeso-2021-111306",
+    "title": "3D networks of nanopores in alumina: Structural and optical properties",
+    "authors": [
+      "Marija Tkalčević",
+      "Jordi Sancho-Parramon",
+      "Lovro Basioli",
+      "Matej Bubaš",
+      "Goran Dražić",
+      "Peter Nadazdy",
+      "Peter Siffalovica",
+      "Maja Mičetić"
+    ],
+    "year": 2021,
+    "journal": "Microporous and Mesoporous Materials",
+    "volume": "325",
+    "pages": "111306",
+    "doi": "10.1016/j.micromeso.2021.111306",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.micromeso.2021.111306",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-3390-coatings11091015",
+    "title": "Fabrication by Spin-Coating and Optical Characterization of Poly(styrene-co-acrylonitrile) Thin Films",
+    "authors": [
+      "Elizabeth Hedl",
+      "Ivana Fabijanić",
+      "Iva Šrut Rakić",
+      "Ivan Vadla",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2021,
+    "journal": "Coatings",
+    "volume": "11",
+    "pages": "1015",
+    "doi": "10.3390/coatings11091015",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/coatings11091015",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-apsusc-2021-150260",
+    "title": "Tailoring plasmonic resonances in Cu-Ag metal islands films",
+    "authors": [
+      "Matej Bubaš",
+      "Vesna Janicki",
+      "Stefano A. Mezzasalma",
+      "Maria Chiara Spadaro",
+      "Jordi Arbiol",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2021,
+    "journal": "Applied Surface Science",
+    "volume": "564",
+    "pages": "150260",
+    "doi": "10.1016/j.apsusc.2021.150260",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.apsusc.2021.150260",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acs-jpcc-1c05910",
+    "title": "DFT-Based Approach Enables Deliberate Tuning of Alloy Nanostructure Plasmonic Properties",
+    "authors": ["Matej Bubaš", "Jordi Sancho-Parramon"],
+    "year": 2021,
+    "journal": "The Journal of Physical Chemistry C",
+    "volume": "125",
+    "pages": "24032-24042",
+    "doi": "10.1021/acs.jpcc.1c05910",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acs.jpcc.1c05910",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-jnoncrysol-2020-120584",
+    "title": "Metal doping of dielectric thin layers by electric field assisted film dissolution",
+    "authors": [
+      "Boris Okorn",
+      "Jordi Sancho-Parramon",
+      "Miodrag Oljaca",
+      "Vesna Janicki"
+    ],
+    "year": 2021,
+    "journal": "Journal of Non-Crystalline Solids",
+    "volume": "554",
+    "pages": "120584",
+    "doi": "10.1016/j.jnoncrysol.2020.120584",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.jnoncrysol.2020.120584",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acsphotonics-0c00381",
+    "title": "The Crystal Field Plasmon Splitting",
+    "authors": [
+      "Stefano Antonio Mezzasalma",
+      "Marek Grzelczak",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2020,
+    "journal": "ACS Photonics",
+    "volume": "7",
+    "pages": "1551-1559",
+    "doi": "10.1021/acsphotonics.0c00381",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acsphotonics.0c00381",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1364-ao-59-00a123",
+    "title": "Broadband phase-shifting mirrors for ultrafast lasers",
+    "authors": [
+      "M. Trubetskov",
+      "T. Amotchkina",
+      "L. Lehnert",
+      "J. Sancho-Parramon",
+      "K. Golyari",
+      "V. Janicki",
+      "M. Ossiander",
+      "M. Schultze",
+      "V. Pervak"
+    ],
+    "year": 2020,
+    "journal": "Applied Optics",
+    "volume": "59",
+    "pages": "A123-A127",
+    "doi": "10.1364/ao.59.00a123",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1364/ao.59.00a123",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1021-acsanm-0c01333",
+    "title": "Ge Quantum Dots Coated with Metal Shells (Al, Ta,\nand Ti) Embedded in Alumina Thin Films for Solar Energy Conversion",
+    "authors": [
+      "Lovro Basioli",
+      "Jordi Sancho-Parramon",
+      "Vito Despoja",
+      "Stjepko Fazinić",
+      "Iva Bogdanović Radović",
+      "Iva Božićević Mihalić",
+      "Krešimir Salamon",
+      "Nikolina Nekić",
+      "Mile Ivanda",
+      "Goran Dražić",
+      "Sigrid Bernstorff",
+      "Giuliana Aquilanti",
+      "Maja Mičetić"
+    ],
+    "year": 2020,
+    "journal": "ACS Applied Nano Materials",
+    "volume": "3",
+    "pages": "8640-8650",
+    "doi": "10.1021/acsanm.0c01333",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1021/acsanm.0c01333",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-solmat-2020-110722",
+    "title": "Ge quantum dot lattices in alumina prepared by nitrogen assisted deposition: Structure and photoelectric conversion efficiency",
+    "authors": [
+      "Marija Tkalčević",
+      "Lovro Basioli",
+      "Krešimir Salamon",
+      "Iva Šarić",
+      "Jordi Sancho Parramon",
+      "Matej Bubaš",
+      "Iva Bogdanović-Radović",
+      "Sigrid Bernstorff",
+      "Zsolt Fogarassy",
+      "Katalin Balázsi",
+      "Mladen Petravić",
+      "Maja Mičetić"
+    ],
+    "year": 2020,
+    "journal": "Solar Energy Materials and Solar Cells",
+    "volume": "218",
+    "pages": "110722",
+    "doi": "10.1016/j.solmat.2020.110722",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.solmat.2020.110722",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-optmat-2020-109752",
+    "title": "Evolution of electric field assisted dissolution of nanoparticles investigated by spectroscopic ellipsometry",
+    "authors": [
+      "Boris Okorn",
+      "Jordi Sancho-Parramon",
+      "Petar Pervan",
+      "Ivana Fabijanić",
+      "Vesna Janicki"
+    ],
+    "year": 2020,
+    "journal": "Optical Materials",
+    "volume": "101",
+    "pages": "109752",
+    "doi": "10.1016/j.optmat.2020.109752",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.optmat.2020.109752",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1038-s41598-019-56673-8",
+    "title": "Optical absorption in array of Ge/Al-shell nanoparticles in an Alumina matrix",
+    "authors": [
+      "Vito Despoja",
+      "Lovro Basioli",
+      "Jordi Sancho Parramon",
+      "Maja Mičetić"
+    ],
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "volume": "10",
+    "pages": "65",
+    "doi": "10.1038/s41598-019-56673-8",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1038/s41598-019-56673-8",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-apsusc-2018-08-124",
+    "title": "Plasmonic resonances in copper island films",
+    "authors": [
+      "Jordi Sancho-Parramon",
+      "Boris Okorn",
+      "Krešimir Salamon",
+      "Vesna Janicki"
+    ],
+    "year": 2019,
+    "journal": "Applied Surface Science",
+    "volume": "463",
+    "pages": "847-853",
+    "doi": "10.1016/j.apsusc.2018.08.124",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.apsusc.2018.08.124",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1002-pssr-201900284",
+    "title": "Plasmonic Refractive Index Sensing Based on Interference in Disordered Composite Films",
+    "authors": [
+      "Boris Okorn",
+      "Vesna Janicki",
+      "Tonica Bončina",
+      "Franc Zupanič",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2019,
+    "journal": "physica status solidi (RRL) – Rapid Research Letters",
+    "volume": "13",
+    "pages": "1900284",
+    "doi": "10.1002/pssr.201900284",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1002/pssr.201900284",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1088-1361-6528-ab1d3c",
+    "title": "Preparation of non-oxidized Ge quantum dot lattices in amorphous Al\n                    2\n                    O\n                    3\n                    , Si\n                    3\n                    N\n                    4\n                    and SiC matrices",
+    "authors": [
+      "Nikolina Nekić",
+      "Iva Šarić",
+      "Krešimir Salamon",
+      "Lovro Basioli",
+      "Jordi Sancho-Parramon",
+      "Jörg Grenzer",
+      "René Hübner",
+      "Sigrid Bernstorff",
+      "Mladen Petravić",
+      "Maja Mičetić"
+    ],
+    "year": 2019,
+    "journal": "Nanotechnology",
+    "volume": "30",
+    "pages": "335601",
+    "doi": "10.1088/1361-6528/ab1d3c",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1088/1361-6528/ab1d3c",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1016-j-tsf-2019-06-037",
+    "title": "Surface morphology evolution during electric field assisted dissolution of thin metal films",
+    "authors": [
+      "Boris Okorn",
+      "Ivana Fabijanić",
+      "Jordi Sancho-Parramon",
+      "Franc Zupanič",
+      "Tonica Bončina",
+      "Vesna Janicki"
+    ],
+    "year": 2019,
+    "journal": "Thin Solid Films",
+    "volume": "685",
+    "pages": "402-407",
+    "doi": "10.1016/j.tsf.2019.06.037",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1016/j.tsf.2019.06.037",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-3390-coatings9060382",
+    "title": "Plasmonic Nanoparticles and Island Films for Solar Energy Harvesting: A Comparative Study of Cu, Al, Ag and Au Performance",
+    "authors": [
+      "Ivana Fabijanić",
+      "Vesna Janicki",
+      "Josep Ferré-Borrull",
+      "Matej Bubaš",
+      "Vesna Blažek Bregović",
+      "Lluis F. Marsal",
+      "Jordi Sancho-Parramon"
+    ],
+    "year": 2019,
+    "journal": "Coatings",
+    "volume": "9",
+    "pages": "382",
+    "doi": "10.3390/coatings9060382",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.3390/coatings9060382",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
+  },
+  {
+    "id": "10-1088-1361-6463-ab1d09",
+    "title": "\n                      \n                        β\n                      \n                    \n                    -TaON thin films: production by reactive magnetron sputtering and the question of non-stoichiometry",
+    "authors": [
+      "K Salamon",
+      "M Mičetić",
+      "J Sancho-Parramon",
+      "I Bogdanović Radović",
+      "Z Siketić",
+      "I Šarić",
+      "M Petravić",
+      "S Bernstorff"
+    ],
+    "year": 2019,
+    "journal": "Journal of Physics D: Applied Physics",
+    "volume": "52",
+    "pages": "305304",
+    "doi": "10.1088/1361-6463/ab1d09",
+    "source": "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon",
+    "featured": false,
+    "connection": "Listed in the IRB scientific record of LOOTS member Jordi Sancho Parramon; the work concerns optical films, nanostructured materials or electromagnetic modelling.",
+    "metadataSources": [
+      "https://api.crossref.org/works/10.1088/1361-6463/ab1d09",
+      "https://www.irb.hr/eng/Divisions/Division-of-Materials-Physics/Laboratory-for-optics-and-optical-thin-films/Employees/Jordi-Sancho-Parramon"
+    ]
   },
   {
     "id": "selective-efad",
@@ -77,7 +1028,8 @@
     "pages": "183508",
     "doi": "10.1063/1.5042037",
     "source": "https://doi.org/10.1063/1.5042037",
-    "featured": false
+    "featured": false,
+    "connection": "Previously verified LOOTS research on plasmonic films and electric-field-assisted dissolution."
   },
   {
     "id": "drude",
@@ -94,6 +1046,7 @@
     "pages": "1800149",
     "doi": "10.1002/pssr.201800149",
     "source": "https://www.croris.hr/crosbi/publikacija/prilog-casopis/256215",
-    "featured": false
+    "featured": false,
+    "connection": "Previously verified LOOTS research on plasmonic films and electric-field-assisted dissolution."
   }
 ]

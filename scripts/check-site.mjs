@@ -29,6 +29,7 @@ for (const file of files) {
     if (!html.includes(required)) fail(`Missing ${required}`);
   if (/PLACEHOLDER|\[SAMPLE\]|10\.0000\/|example\.org/.test(html))
     fail('Demo content detected');
+  if (html.includes('\uFFFD')) fail('Invalid character encoding');
   for (const img of html.matchAll(/<img\b[^>]*>/g))
     if (!/\balt="[^"]+"/.test(img[0])) fail('Image missing descriptive alt');
   for (const match of html.matchAll(/\b(href|src)="([^"]+)"/g)) {
@@ -69,7 +70,14 @@ assert.equal(
   pubs.length,
   'Duplicate DOI',
 );
-for (const name of ['projects', 'members', 'publications', 'news', 'gallery']) {
+for (const name of [
+  'projects',
+  'members',
+  'publications',
+  'news',
+  'gallery',
+  'equipment',
+]) {
   const data = JSON.parse(fs.readFileSync(`src/content/${name}.json`));
   assert.equal(
     new Set(data.map((p) => p.id)).size,
