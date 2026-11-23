@@ -17,6 +17,7 @@ No approved photographs were supplied. Gallery therefore presents the scientific
 - Static validation: 267 local link/asset references pass; metadata, headings, anchors, image alt text, duplicate IDs/DOIs and invalid replacement-character checks pass.
 - Browser visual review: all 11 pages at 1440×1000 desktop and 390×844 mobile, without horizontal overflow. Corrected content-loader ordering and a text-encoding issue during review.
 - Publication author search plus 2026 filter returns one Tredhaku paper; unmatched search gives the empty state. Mobile navigation opens and closes with Escape. News pause control stops animation and reveals the full static list. Hover/focus and reduced-motion rules are included; reduced-motion behavior was checked in source, not by OS preference emulation.
+- All six checked text/background colour pairs exceed 4.5:1 (5.94:1–15.54:1). The HRZZ image loads correctly; no browser console errors/warnings were observed. The directory also fits a 768 px tablet viewport.
 - Gallery/assets and current source details are documented; basic browser checks are not a certified accessibility audit.
 
 ## Deployment
@@ -25,7 +26,7 @@ Authorised repository: https://github.com/hrishis0218/loots-website
 
 Production URL: https://hrishis0218.github.io/loots-website/
 
-The revision is ready for the existing GitHub Pages workflow. Deployment result will be recorded after the build and live-browser verification.
+Revision f537871 deployed successfully through the existing Pages workflow. Both build and deployment passed: https://github.com/hrishis0218/loots-website/actions/runs/45148423829. The live homepage, directory, facilities and publications were inspected in the browser: nine current members, seven equipment/capability entries, 45 publications, the corrected hero and dated news are present. No horizontal overflow was found on those live pages. A local screenshot is preserved at .local-backup/revision/live-home.jpg. This documentation-only follow-up does not change the rendered site.
 
 ## Maintenance
 
