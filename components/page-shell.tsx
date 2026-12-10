@@ -2,11 +2,11 @@ import type { ReactNode } from 'react'
 
 export function PageHeader({ eyebrow, title, intro }: { eyebrow: string; title: string; intro?: ReactNode }) {
   return (
-    <div className="mx-auto max-w-6xl px-6 pb-10 pt-16 md:pt-20">
-      <p className="font-mono text-xs uppercase tracking-widest text-primary">{eyebrow}</p>
-      <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance md:text-5xl">{title}</h1>
-      {intro && <div className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground text-pretty">{intro}</div>}
-    </div>
+    <div className="bg-secondary">
+      <div className="mx-auto max-w-6xl px-6 py-16"><p className="sr-only">{eyebrow}</p>
+      <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-balance md:text-4xl">{title}</h1>
+      {intro && <div className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground text-pretty">{intro}</div>}
+    </div></div>
   )
 }
 
@@ -31,7 +31,7 @@ export function Section({
       {title && (
         <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
           <div className="flex max-w-2xl flex-col gap-2">
-            <h2 id={headingId} className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">
+            <h2 id={headingId} className="text-xl font-semibold tracking-tight text-balance md:text-2xl">
               {title}
             </h2>
             {description && <p className="leading-relaxed text-muted-foreground text-pretty">{description}</p>}

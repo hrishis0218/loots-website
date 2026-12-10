@@ -18,18 +18,18 @@ export function MemberCard({ member }: { member: Member }) {
   const links = (Object.keys(linkLabels) as (keyof Member['links'])[]).filter((k) => member.links[k])
 
   return (
-    <article className="flex gap-5 border-t py-6">
+    <article className="flex flex-col gap-3 py-2">
       {member.photo ? (
         <Image
           src={member.photo}
           alt={`Portrait of ${member.name}`}
-          width={88}
-          height={88}
-          className="size-20 shrink-0 rounded-md object-cover md:size-22"
+          width={240}
+          height={240}
+          className="aspect-square w-full object-cover"
         />
       ) : (
         <div
-          className="flex size-20 shrink-0 items-center justify-center rounded-md bg-accent font-mono text-lg font-semibold text-accent-foreground md:size-22"
+          className="flex aspect-square w-full items-center justify-center bg-accent text-xl font-semibold text-accent-foreground"
           aria-hidden="true"
         >
           {initials(member.name)}
@@ -43,7 +43,7 @@ export function MemberCard({ member }: { member: Member }) {
         <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm">
           {member.email && (
             <a href={`mailto:${member.email}`} className="break-all text-foreground hover:text-primary">
-              {member.email}
+              Email
             </a>
           )}
           {member.phone && <span className="text-muted-foreground">{member.phone}</span>}

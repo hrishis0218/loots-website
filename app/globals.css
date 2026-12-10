@@ -127,3 +127,5 @@
 .spectral-line {
   background: linear-gradient(90deg, var(--cyan), var(--primary) 50%, var(--violet));
 }
+
+:root,.dark{color-scheme:light;--background:#fff;--foreground:#252525;--card:#fff;--card-foreground:#252525;--primary:#111;--primary-foreground:#fff;--secondary:#dfdfdf;--secondary-foreground:#252525;--muted:#f6f5ef;--muted-foreground:#454545;--accent:#eee;--accent-foreground:#252525;--border:#d6d6d6;--input:#d6d6d6;--ring:#333;--cyan:#555;--violet:#555;--radius:0rem;--popover:#fff;--popover-foreground:#252525}body{font-size:15px;line-height:1.6}.spectral-line{display:none}.editorial-button{display:inline-block;background:#111;color:white;padding:10px 20px;font-size:13px;font-weight:500}.editorial-button:hover{background:#444}.editorial-outline{background:white;color:#111;border:1px solid #111}.editorial-outline:hover{background:#eee}.editorial-band{background:#dfdfdf}.editorial-warm{background:#f6f5ef}

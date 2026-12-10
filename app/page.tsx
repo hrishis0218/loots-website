@@ -1,7 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 import { HomeHero } from '@/components/home/home-hero'
-import { NewsTicker } from '@/components/news-ticker'
 import { ResearchOverview } from '@/components/home/research-overview'
 import { HighlightsList } from '@/components/highlights-list'
 import { PublicationItem } from '@/components/publication-item'
@@ -14,8 +12,8 @@ import { projects } from '@/data/projects'
 
 function MoreLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
-    <Link href={href} className="inline-flex items-center gap-1 text-sm text-primary hover:underline">
-      {children} <ArrowRight className="size-3.5" aria-hidden="true" />
+    <Link href={href} className="editorial-button">
+      {children}
     </Link>
   )
 }
@@ -29,16 +27,15 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
-      <NewsTicker />
       <ResearchOverview />
 
-      <Section
+      <div className="editorial-band"><Section
         id="highlights"
         title="Selected research highlights"
         action={<MoreLink href="/research#highlights">All highlights</MoreLink>}
       >
         <HighlightsList items={highlights.filter((h) => h.featured)} />
-      </Section>
+      </Section></div>
 
       <Section
         id="recent-publications"

@@ -35,11 +35,10 @@ export default function ResearchPage() {
         </ul>
       </nav>
 
-      {researchAreas.map((area, i) => (
+      {researchAreas.map((area) => (
         <section key={area.slug} id={area.slug} aria-labelledby={`${area.slug}-h`} className="mx-auto max-w-6xl scroll-mt-28 px-6 py-12">
           <div className="grid gap-10 border-t pt-10 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
             <div className="flex flex-col gap-4">
-              <span className={`h-1 w-12 rounded-full ${accents[i]}`} aria-hidden="true" />
               <h2 id={`${area.slug}-h`} className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">
                 {area.title}
               </h2>
@@ -51,7 +50,7 @@ export default function ResearchPage() {
             </div>
             <div className="flex flex-col gap-6">
               <figure className="flex flex-col gap-2">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-lg border bg-muted">
+                <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                   <Image
                     src={area.image.src}
                     alt={area.image.alt}
