@@ -11,7 +11,7 @@ export default function TeamPage() {
       <PageHeader eyebrow="Team" title="Laboratory members" />
       {memberGroups.map((group) => (
         <Section key={group.title} title={group.title}>
-          <div className="grid gap-x-10 md:grid-cols-2">
+          <div className="grid gap-6 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
             {group.members.map((m) => (
               <MemberCard key={m.name} member={m} />
             ))}
@@ -19,7 +19,7 @@ export default function TeamPage() {
         </Section>
       ))}
       {formerMembers.length > 0 && (
-        <Section title="Former members">
+        <div className="editorial-band"><Section title="Former members">
           <ul className="grid gap-x-10 border-t pt-2 sm:grid-cols-2">
             {formerMembers.map((m) => (
               <li key={m.name} className="flex justify-between gap-4 border-b py-3 text-sm">
@@ -28,7 +28,7 @@ export default function TeamPage() {
               </li>
             ))}
           </ul>
-        </Section>
+        </Section></div>
       )}
     </>
   )
